@@ -1,0 +1,26 @@
+[
+  {
+    "id": "exam-name-1",
+    "type": "input",
+    "value": "xat",
+    "trusted": true
+  },
+  {
+    "id": "exam-name-1",
+    "type": "change",
+    "value": "xat",
+    "trusted": true
+  },
+  {
+    "id": "predictor-specialization",
+    "type": "input",
+    "value": "finance",
+    "trusted": true
+  },
+  {
+    "id": "predictor-specialization",
+    "type": "change",
+    "value": "finance",
+    "trusted": true
+  }
+]

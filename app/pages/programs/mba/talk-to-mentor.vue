@@ -8,9 +8,9 @@ import { useFormPreview } from "~~/app/composables/useFormPreview";
 import MbaSubpageHero from "~~/app/components/mba/MbaSubpageHero.vue";
 
 useSeoMeta({
-  title: "Talk to an MBA Mentor | College FAQs",
+  title: "Talk to an MBA Mentor | collegefaqs.com",
   description:
-    "Request a callback and discuss your MBA admission questions with College FAQs.",
+    "Request a callback and discuss your MBA admission questions with collegefaqs.com.",
 });
 
 const successDialogOpen = ref(false);
@@ -26,20 +26,21 @@ async function submitForm() {
 <template>
   <div class="mba-subpage">
     <MbaSubpageHero
+      compact
       eyebrow="Personal guidance"
       title="Talk to a mentor about your MBA plans."
       description="Share your questions, preferred colleges, exam situation, or admission concerns and continue the discussion with a mentor."
     />
 
-    <section class="section">
+    <section class="section mba-form-page__section">
       <div class="container mba-page-grid">
         <div class="mba-page-main">
           <div class="mba-panel">
             <div class="mba-panel__heading">
               <h2>Request a callback</h2>
               <p>
-                Leave the details needed to understand what you would like to
-                discuss.
+                Mention your questions and we will get back to you with all the
+                details.
               </p>
             </div>
 
@@ -55,7 +56,7 @@ async function submitForm() {
               @submit.prevent="submitForm"
             >
               <FormAvailability>
-                <FormDisclosure />
+                <p class="form-help">Fields marked * are required.</p>
                 <div class="mba-form-row mba-form-row--2">
                   <div class="form-field">
                     <label class="form-label" for="mentor-name"
@@ -167,7 +168,7 @@ async function submitForm() {
                       "
                     >
                       <option value="">Choose a program</option>
-                      <option value="mba" selected>MBA</option>
+                      <option value="mba" selected>MBA / PGDM</option>
                       <option value="engineering">Engineering</option>
                       <option value="study-abroad">Study Abroad</option>
                     </select>
@@ -208,6 +209,17 @@ async function submitForm() {
                   >
                     Request callback
                   </button>
+                </div>
+                <div class="mba-panel mba-panel--soft flow">
+                  <p>
+                    Mention your questions and we will get back to you with all
+                    the details.
+                  </p>
+                  <FormDisclosure>
+                    Submitting this form sends your information to
+                    collegefaqs.com and saves it so your enquiry can be
+                    reviewed.
+                  </FormDisclosure>
                 </div>
               </FormAvailability>
             </form>

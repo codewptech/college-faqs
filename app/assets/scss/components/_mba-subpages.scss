@@ -50,6 +50,22 @@
   font-size: var(--font-size-lg);
 }
 
+.mba-subhero--compact {
+  padding-block: var(--space-6);
+}
+
+.mba-subhero--compact .mba-subhero__inner {
+  gap: var(--space-4);
+}
+
+.mba-subhero--compact .mba-subhero__content {
+  --flow-space: var(--space-2);
+}
+
+.mba-form-page__section {
+  padding-block: var(--space-6) var(--space-12);
+}
+
 .mba-page-grid {
   display: grid;
   gap: var(--space-8);

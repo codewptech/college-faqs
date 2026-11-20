@@ -1,58 +1,55 @@
 <script setup lang="ts">
 import type { ResponsiveImage } from "~~/app/data/content/types";
+import MbaApplicationGuidance from "~~/app/components/mba/MbaApplicationGuidance.vue";
 import MbaToolCard from "~~/app/components/mba/MbaToolCard.vue";
 
 useSeoMeta({
-  title: "MBA Admission Guidance & Tools | College FAQs",
+  title: "MBA Admission Guidance & Tools | collegefaqs.com",
   description:
-    "Explore MBA admission guidance, mentor support, college predictor, applications, college updates, coupons, and GDPI preparation with College FAQs.",
+    "Explore MBA admission guidance, mentor support, college predictor, applications, college updates, coupons, and GDPI preparation with collegefaqs.com.",
 });
 
-const quickActions = [
+const admissionTools = [
   {
-    title: "Talk to Mentor",
+    title: "Talk to a Mentor",
     description: "Discuss your MBA plans and questions with a mentor.",
     to: "/programs/mba/talk-to-mentor",
-    icon: "💬",
+    icon: "mentor",
   },
   {
     title: "College Predictor",
     description: "Organize your entrance exam results and college preferences.",
     to: "/programs/mba/college-predictor",
-    icon: "◎",
+    icon: "predictor",
   },
   {
     title: "Application Form",
     description:
       "Start or share the information required for MBA applications.",
     to: "/programs/mba/application-form",
-    icon: "▤",
+    icon: "application",
   },
   {
-    title: "Coupons",
+    title: "Discount Coupons",
     description:
       "Open the offers area for any verified items that are published.",
     to: "/programs/mba/coupons",
-    icon: "%",
+    icon: "coupon",
   },
   {
     title: "College Updates",
     description:
       "Open the updates area for verified admission notices when published.",
     to: "/programs/mba/college-updates",
-    icon: "↗",
+    icon: "updates",
   },
-];
 
-const admissionTools = [
-  ...quickActions,
   {
     title: "GDPI Preparation",
     description:
       "Prepare for group discussions, personal interviews, and selection rounds.",
     to: "/programs/mba/gdpi-preparation",
-    icon: "✦",
-    featured: true,
+    icon: "discussion",
   },
 ];
 
@@ -60,12 +57,10 @@ const decisionPoints = [
   "Program fit and specialization options",
   "Fees, financing, and expected return on investment",
   "Location, campus environment, and peer group",
-  "Placement context and career opportunities",
+  "Placement quality and long-term career opportunities",
 ];
 const heroImage: ResponsiveImage = {
-  src: "/editorial/landing-mba-hero-768.webp",
-  srcset:
-    "/editorial/landing-mba-hero-480.webp 480w, /editorial/landing-mba-hero-768.webp 768w, /editorial/landing-mba-hero-1024.webp 1024w, /editorial/landing-mba-hero-1448.webp 1448w",
+  src: "https://assets.collegefaqs.com/mba/hero-image.png",
   sizes:
     "(min-width: 1280px) 548px, (min-width: 1024px) calc((100vw - 128px) * 0.475), (min-width: 768px) calc((100vw - 88px) * 0.475), calc(100vw - 32px)",
   width: 1448,
@@ -80,9 +75,9 @@ const heroImage: ResponsiveImage = {
       <div class="container mba-hero__grid">
         <div class="mba-hero__content flow">
           <p class="mba-eyebrow">MBA admissions</p>
-          <h1>Make your MBA admission journey easier to understand.</h1>
+          <h1>Your MBA admission journey, made simpler and easier.</h1>
           <p class="mba-hero__lead">
-            Explore practical MBA guidance, admission tools, application
+            Explore practical MBA / PGDM admission guidance, application
             support, college updates, and personal counselling when you need it.
           </p>
           <div class="mba-hero__actions">
@@ -90,16 +85,12 @@ const heroImage: ResponsiveImage = {
               class="btn btn--primary btn--lg"
               to="/programs/mba/talk-to-mentor"
             >
-              Talk to a mentor
+              Talk to a Mentor
             </NuxtLink>
             <a class="btn btn--secondary btn--lg" href="#mba-tools"
               >Explore MBA tools</a
             >
           </div>
-          <p class="mba-hero__note">
-            Explore first. Discuss your situation when you need personal
-            guidance.
-          </p>
         </div>
 
         <div class="mba-hero__visual" aria-hidden="true">
@@ -111,36 +102,6 @@ const heroImage: ResponsiveImage = {
             :width="heroImage.width"
             :height="heroImage.height"
           />
-        </div>
-      </div>
-    </section>
-
-    <section class="mba-quick section" aria-labelledby="quick-actions-title">
-      <div class="container">
-        <div class="mba-section-heading mba-section-heading--compact">
-          <div class="flow">
-            <p class="mba-eyebrow">Start here</p>
-            <h2 id="quick-actions-title">What would you like help with?</h2>
-          </div>
-          <p>
-            Jump directly to the MBA tool or support area that matches your
-            current need.
-          </p>
-        </div>
-
-        <div class="mba-quick__grid">
-          <NuxtLink
-            v-for="item in quickActions"
-            :key="item.to"
-            class="mba-quick-link"
-            :to="item.to"
-          >
-            <span class="mba-quick-link__icon" aria-hidden="true">{{
-              item.icon
-            }}</span>
-            <span>{{ item.title }}</span>
-            <span class="mba-quick-link__arrow" aria-hidden="true">→</span>
-          </NuxtLink>
         </div>
       </div>
     </section>
@@ -174,13 +135,14 @@ const heroImage: ResponsiveImage = {
       </div>
     </section>
 
+    <MbaApplicationGuidance />
+
     <section class="section mba-choice" aria-labelledby="mba-choice-title">
       <div class="container mba-choice__panel">
         <div class="mba-choice__content flow">
           <p class="mba-eyebrow">Choosing the right college</p>
           <h2 id="mba-choice-title">
-            A college decision deserves more than one ranking or one
-            recommendation.
+            A college decision deserves more than a ranking or a recommendation.
           </h2>
           <p>
             The right MBA option depends on your goals, budget, exam
@@ -280,10 +242,6 @@ const heroImage: ResponsiveImage = {
   flex-wrap: wrap;
   gap: var(--space-3);
 }
-.mba-hero__note {
-  color: var(--color-text-muted);
-  font-size: var(--font-size-sm);
-}
 .mba-hero__visual {
   width: 100%;
   aspect-ratio: 4 / 3;
@@ -310,50 +268,6 @@ const heroImage: ResponsiveImage = {
   max-width: 40rem;
   color: var(--color-text-secondary);
 }
-.mba-section-heading--compact {
-  margin-bottom: var(--space-8);
-}
-
-.mba-quick {
-  background: var(--color-white);
-}
-.mba-quick__grid {
-  display: grid;
-  gap: var(--space-3);
-}
-.mba-quick-link {
-  display: grid;
-  grid-template-columns: auto 1fr auto;
-  align-items: center;
-  gap: var(--space-3);
-  padding: var(--space-4);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-md);
-  background: var(--color-white);
-  color: var(--color-text);
-  font-weight: var(--font-weight-semibold);
-  text-decoration: none;
-}
-.mba-quick-link:hover,
-.mba-quick-link:focus-visible {
-  border-color: var(--color-primary-600);
-  background: var(--color-primary-50);
-  color: var(--color-text);
-  text-decoration: none;
-}
-.mba-quick-link__icon {
-  display: grid;
-  width: 2.25rem;
-  height: 2.25rem;
-  place-items: center;
-  border-radius: var(--radius-sm);
-  background: var(--color-primary-50);
-  color: var(--color-primary-700);
-}
-.mba-quick-link__arrow {
-  color: var(--color-primary-700);
-}
-
 .mba-tools {
   background: var(--color-gray-50);
 }
@@ -448,12 +362,6 @@ const heroImage: ResponsiveImage = {
   text-underline-offset: 0.2em;
 }
 
-@include respond-to(sm) {
-  .mba-quick__grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
 @include respond-to(md) {
   .mba-hero__grid {
     grid-template-columns: minmax(0, 1.05fr) minmax(20rem, 0.95fr);
@@ -483,17 +391,6 @@ const heroImage: ResponsiveImage = {
 
   .mba-hero__grid {
     gap: var(--space-16);
-  }
-  .mba-quick__grid {
-    grid-template-columns: repeat(5, minmax(0, 1fr));
-  }
-  .mba-quick-link {
-    grid-template-columns: 1fr;
-    align-content: start;
-    min-height: 10rem;
-  }
-  .mba-quick-link__arrow {
-    margin-top: auto;
   }
   .mba-tools__grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));

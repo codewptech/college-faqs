@@ -1,4 +1,4 @@
-# College FAQs V1 — Phase B implementation report
+# collegefaqs.com V1 — Phase B implementation report
 
 Delivered source date: 24 October 2026. The original Phase B working-tree baseline, including its pre-existing changes, is documented in [the initial audit](phase-b-form-audit.md) and [baseline checksums](phase-b-baseline-manifest.json). The rate-limit removal uses the complete supplied college-faqs-v1-phase-b-full.zip as its baseline.
 

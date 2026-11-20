@@ -17,6 +17,8 @@ jobs:
     name: CI
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    outputs:
+      verified_sha: ${{ steps.revision.outputs.sha }}
 
     # This service exists only for this CI job; production PostgreSQL stays in Neon.
     services:
@@ -40,6 +42,8 @@ jobs:
     steps:
       - name: Checkout exact commit
         uses: actions/checkout@v6
+        with:
+          ref: ${{ github.sha }}
 
       - name: Set up Node.js
         uses: actions/setup-node@v6
@@ -55,6 +59,15 @@ jobs:
 
       - name: Technical checks
         run: npm run check:all
+
+      - name: Record verified revision
+        id: revision
+        env:
+          EXPECTED_SHA: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$EXPECTED_SHA"
+          printf 'sha=%s\n' "$EXPECTED_SHA" >> "$GITHUB_OUTPUT"
 
   deploy:
     name: Deploy exact commit
@@ -99,7 +112,7 @@ jobs:
         env:
           VPS_HOST: ${{ secrets.VPS_HOST }}
           VPS_USER: ${{ secrets.VPS_USER }}
-          DEPLOY_SHA: ${{ github.sha }}
+          DEPLOY_SHA: ${{ needs.ci.outputs.verified_sha }}
         run: |
           set -euo pipefail
 
@@ -118,6 +131,8 @@ jobs:
 
           DEPLOY_SHA="$1"
 
+          [[ "$DEPLOY_SHA" =~ ^[0-9a-f]{40}$ ]] || { echo "Invalid workflow revision." >&2; exit 1; }
+
           cd /srv/webphin/apps/college-faqs
 
           echo "Fetching main..."
@@ -126,30 +141,23 @@ jobs:
           CURRENT_MAIN="$(git rev-parse origin/main)"
 
           if [ "$DEPLOY_SHA" != "$CURRENT_MAIN" ]; then
-            echo "Skipping stale deployment."
+            echo "Rejecting stale deployment."
             echo "Workflow SHA: $DEPLOY_SHA"
             echo "Current main: $CURRENT_MAIN"
-            exit 0
+            exit 1
           fi
 
           echo "Deploying $DEPLOY_SHA"
 
           git cat-file -e "${DEPLOY_SHA}^{commit}"
 
-          git reset --hard "$DEPLOY_SHA"
-
-          echo "Building production images..."
-          docker compose build college-faqs
-
-          echo "Starting production application..."
-          if ! docker compose up -d --wait --wait-timeout 120; then
-            echo "Deployment failed health check."
-            docker compose ps
-            docker compose logs --tail=100 college-faqs
-            exit 1
-          fi
-
-          echo "Production deployment healthy."
-          docker compose ps
+          # Bootstrap from the selected commit, never a local/untracked script.
+          # The persistent checkout and its private .env remain untouched.
+          RELEASE_ROOT="$(mktemp -d /tmp/college-faqs-release.XXXXXX)"
+          trap 'rm -rf -- "$RELEASE_ROOT"' EXIT
+          git show "$DEPLOY_SHA:scripts/prepare-release.sh" > "$RELEASE_ROOT/prepare.sh"
+          bash "$RELEASE_ROOT/prepare.sh" "$PWD" "$DEPLOY_SHA" "$RELEASE_ROOT/source"
+          bash "$RELEASE_ROOT/source/scripts/deploy-release.sh" \
+            "$RELEASE_ROOT/source" "$DEPLOY_SHA" "$PWD"
 
           REMOTE

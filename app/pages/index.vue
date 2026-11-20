@@ -4,15 +4,13 @@ import ProgramCard from "~~/app/components/home/ProgramCard.vue";
 import { getExploreResources } from "~~/app/data/resourceCatalog";
 
 useSeoMeta({
-  title: "College FAQs | MBA, Engineering & Study Abroad Guidance",
+  title: "collegefaqs.com | MBA, Engineering & Study Abroad Guidance",
   description:
-    "Explore practical guidance for MBA, Engineering, and Study Abroad decisions with College FAQs — Your College Repository.",
+    "Explore practical guidance for MBA, Engineering, and Study Abroad decisions with collegefaqs.com — Your College Repository.",
 });
 
 const heroImage: ResponsiveImage = {
-  src: "/editorial/landing-home-hero-768.webp",
-  srcset:
-    "/editorial/landing-home-hero-480.webp 480w, /editorial/landing-home-hero-768.webp 768w, /editorial/landing-home-hero-1024.webp 1024w, /editorial/landing-home-hero-1448.webp 1448w",
+  src: "https://assets.collegefaqs.com/home/hero-image.png",
   sizes:
     "(min-width: 1280px) 548px, (min-width: 1024px) calc((100vw - 128px) * 0.475), (min-width: 768px) 608px, calc(100vw - 32px)",
   width: 1448,
@@ -24,12 +22,10 @@ const programs = [
   {
     title: "MBA",
     description:
-      "Explore MBA options, admission support, application guidance, and resources for making a confident management education decision.",
+      "Explore MBA colleges, understand admission requirements, compare programs, and get guidance to make informed education decisions.",
     to: "/programs/mba",
     image: {
-      src: "/editorial/landing-home-mba-768.webp",
-      srcset:
-        "/editorial/landing-home-mba-480.webp 480w, /editorial/landing-home-mba-768.webp 768w, /editorial/landing-home-mba-1024.webp 1024w, /editorial/landing-home-mba-1448.webp 1448w",
+      src: "https://assets.collegefaqs.com/mba/hero-image.png",
       sizes:
         "(min-width: 1280px) 390px, (min-width: 1024px) calc((100vw - 112px) / 3), (min-width: 768px) calc((100vw - 96px) / 3), calc(100vw - 34px)",
       width: 1448,
@@ -40,12 +36,10 @@ const programs = [
   {
     title: "Engineering",
     description:
-      "Understand engineering pathways, compare options, and explore the information you need before making an admission decision.",
+      "Explore engineering pathways, compare colleges and courses, and get the guidance you need to make informed admission decisions.",
     to: "/programs/engineering",
     image: {
-      src: "/editorial/landing-home-engineering-768.webp",
-      srcset:
-        "/editorial/landing-home-engineering-480.webp 480w, /editorial/landing-home-engineering-768.webp 768w, /editorial/landing-home-engineering-1024.webp 1024w, /editorial/landing-home-engineering-1448.webp 1448w",
+      src: "https://assets.collegefaqs.com/engineering/hero-image.png",
       sizes:
         "(min-width: 1280px) 390px, (min-width: 1024px) calc((100vw - 112px) / 3), (min-width: 768px) calc((100vw - 96px) / 3), calc(100vw - 34px)",
       width: 1448,
@@ -56,12 +50,10 @@ const programs = [
   {
     title: "Study Abroad",
     description:
-      "Start with practical guidance on destinations, profile evaluation, applications, and planning your study abroad journey.",
+      "Get practical guidance on study destinations, profile evaluation, applications, and planning your study abroad journey.",
     to: "/programs/study-abroad",
     image: {
-      src: "/editorial/landing-home-study-768.webp",
-      srcset:
-        "/editorial/landing-home-study-480.webp 480w, /editorial/landing-home-study-768.webp 768w, /editorial/landing-home-study-1024.webp 1024w, /editorial/landing-home-study-1448.webp 1448w",
+      src: "https://assets.collegefaqs.com/study-abroad/hero-image.png",
       sizes:
         "(min-width: 1280px) 390px, (min-width: 1024px) calc((100vw - 112px) / 3), (min-width: 768px) calc((100vw - 96px) / 3), calc(100vw - 34px)",
       width: 1448,
@@ -88,7 +80,7 @@ const supportItems = [
     number: "03",
     title: "Navigate applications",
     description:
-      "Use practical support for application forms, documentation, and the steps involved in the admission process.",
+      "Use practical support for application forms, documentation, discount coupons and the steps involved in the admission process.",
   },
   {
     number: "04",
@@ -106,17 +98,16 @@ const resources = getExploreResources();
     <section class="home-hero section">
       <div class="container home-hero__grid">
         <div class="home-hero__content flow">
-          <p class="home-eyebrow">Your College Repository</p>
-
           <h1>
-            Practical guidance for your
-            <span class="home-hero__highlight">next college decision.</span>
+            Practical Guidance for your
+            <span class="home-hero__highlight">Next College Decision</span>
           </h1>
 
-          <p class="home-hero__lead">
-            Explore MBA, Engineering, and Study Abroad pathways, understand your
-            options, and get support when you need help moving forward.
-          </p>
+          <ul class="home-hero__lead">
+            <li>Explore MBA, Engineering &amp; Study Abroad</li>
+            <li>Evaluate colleges, courses &amp; career options</li>
+            <li>Make informed decisions with expert guidance</li>
+          </ul>
 
           <div class="home-hero__actions">
             <a class="btn btn--primary btn--lg" href="#programs">
@@ -124,7 +115,7 @@ const resources = getExploreResources();
             </a>
 
             <NuxtLink class="btn btn--secondary btn--lg" to="/about">
-              About College FAQs
+              About collegefaqs.com
             </NuxtLink>
           </div>
 
@@ -136,7 +127,6 @@ const resources = getExploreResources();
         <div class="home-hero__visual" aria-hidden="true">
           <img
             :src="heroImage.src"
-            :srcset="heroImage.srcset"
             :sizes="heroImage.sizes"
             :alt="heroImage.alt"
             :width="heroImage.width"
@@ -157,12 +147,6 @@ const resources = getExploreResources();
             <p class="home-eyebrow">Explore programs</p>
             <h2 id="programs-title">Choose the path you want to explore.</h2>
           </div>
-
-          <p>
-            Start with the area that matches your current goal. Each program
-            section will bring together guidance, tools, and relevant admission
-            support.
-          </p>
         </div>
 
         <div class="home-programs__grid">
@@ -178,13 +162,11 @@ const resources = getExploreResources();
     <section class="section home-support" aria-labelledby="support-title">
       <div class="container home-support__layout">
         <div class="home-support__intro flow">
-          <p class="home-eyebrow">How College FAQs helps</p>
-          <h2 id="support-title">
-            Useful information, followed by practical support.
-          </h2>
+          <p class="home-eyebrow">How collegefaqs.com helps</p>
+          <h2 id="support-title">Useful Information. Practical Guidance.</h2>
           <p>
             College decisions often involve more than finding a list of
-            institutions. The aim is to make the process easier to understand
+            institutions. Our aim is to make the process easier to understand
             and easier to act on.
           </p>
         </div>
@@ -218,11 +200,6 @@ const resources = getExploreResources();
               Start with the question in front of you.
             </h2>
           </div>
-
-          <p>
-            Use the Explore section when you need focused information beyond a
-            single program.
-          </p>
         </div>
 
         <div class="home-resources__grid">
@@ -269,7 +246,7 @@ const resources = getExploreResources();
               Browse programs
             </a>
             <NuxtLink class="home-cta__text-link" to="/about">
-              Learn about College FAQs
+              Learn about collegefaqs.com
               <span aria-hidden="true">→</span>
             </NuxtLink>
           </div>
@@ -318,6 +295,9 @@ const resources = getExploreResources();
 }
 
 .home-hero__lead {
+  display: grid;
+  gap: var(--space-2);
+  padding-left: var(--space-6);
   color: var(--color-text-secondary);
   font-size: var(--font-size-lg);
 }
@@ -497,11 +477,6 @@ const resources = getExploreResources();
 }
 
 @include respond-to(md) {
-  .home-section-heading {
-    grid-template-columns: minmax(0, 1.4fr) minmax(16rem, 0.6fr);
-    align-items: end;
-  }
-
   .home-programs__grid,
   .home-resources__grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));

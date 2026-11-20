@@ -1,0 +1,110 @@
+{
+  "date": "2026-11-19",
+  "localBuild": true,
+  "productionApplicationOrDatabaseAccessed": false,
+  "approvedPublicAssetFetched": true,
+  "approvedHero": "https://assets.collegefaqs.com/about-us/hero-image.png",
+  "viewports": [
+    {
+      "width": 390,
+      "height": 844,
+      "hero": {
+        "source": "https://assets.collegefaqs.com/about-us/hero-image.png",
+        "naturalWidth": 1448,
+        "naturalHeight": 1086,
+        "renderedWidth": 343,
+        "renderedHeight": 257.25,
+        "top": 293.125,
+        "bottom": 550.375,
+        "viewportHeight": 844,
+        "horizontalOverflow": false
+      },
+      "values": ["1,000+", "1,000+"],
+      "contact": {
+        "href": "https://wa.me/919934114786",
+        "label": "WhatsApp\n+91 99341 14786",
+        "width": 358
+      },
+      "exactPredictorCopy": true
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "hero": {
+        "source": "https://assets.collegefaqs.com/about-us/hero-image.png",
+        "naturalWidth": 1448,
+        "naturalHeight": 1086,
+        "renderedWidth": 608,
+        "renderedHeight": 456,
+        "top": 283.890625,
+        "bottom": 739.890625,
+        "viewportHeight": 1024,
+        "horizontalOverflow": false
+      },
+      "values": ["1,000+", "1,000+"],
+      "contact": {
+        "href": "https://wa.me/919934114786",
+        "label": "WhatsApp\n+91 99341 14786",
+        "width": 720
+      },
+      "exactPredictorCopy": true
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "hero": {
+        "source": "https://assets.collegefaqs.com/about-us/hero-image.png",
+        "naturalWidth": 1448,
+        "naturalHeight": 1086,
+        "renderedWidth": 547.203125,
+        "renderedHeight": 410.390625,
+        "top": 178.84375,
+        "bottom": 589.234375,
+        "viewportHeight": 768,
+        "horizontalOverflow": false
+      },
+      "values": ["1,000+", "1,000+"],
+      "contact": {
+        "href": "https://wa.me/919934114786",
+        "label": "WhatsApp\n+91 99341 14786",
+        "width": 147.484375
+      },
+      "exactPredictorCopy": true
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "hero": {
+        "source": "https://assets.collegefaqs.com/about-us/hero-image.png",
+        "naturalWidth": 1448,
+        "naturalHeight": 1086,
+        "renderedWidth": 547.203125,
+        "renderedHeight": 410.390625,
+        "top": 179.84375,
+        "bottom": 590.234375,
+        "viewportHeight": 900,
+        "horizontalOverflow": false
+      },
+      "values": ["1,000+", "1,000+"],
+      "contact": {
+        "href": "https://wa.me/919934114786",
+        "label": "WhatsApp\n+91 99341 14786",
+        "width": 147.484375
+      },
+      "exactPredictorCopy": true
+    }
+  ],
+  "disclosures": [
+    {
+      "route": "college-predictor",
+      "legalBeforeButton": true
+    },
+    {
+      "route": "talk-to-mentor",
+      "legalBeforeButton": false
+    }
+  ],
+  "uncaughtErrors": [],
+  "hydrationWarnings": [],
+  "ownedProcessesStopped": true
+}

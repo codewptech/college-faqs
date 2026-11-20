@@ -1,7 +1,8 @@
 services:
   college-faqs:
+    image: college-faqs-college-faqs:${RELEASE_SHA:-latest}
     build:
-      context: .
+      context: ${RELEASE_CONTEXT:-.}
       dockerfile: Dockerfile
 
     ports:

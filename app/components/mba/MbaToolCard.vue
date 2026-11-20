@@ -1,20 +1,17 @@
 <script setup lang="ts">
+import MbaIcon from "~~/app/components/mba/MbaIcon.vue";
+
 defineProps<{
   title: string;
   description: string;
   to: string;
   icon: string;
-  featured?: boolean;
 }>();
 </script>
 
 <template>
-  <NuxtLink
-    class="mba-tool-card"
-    :class="{ 'mba-tool-card--featured': featured }"
-    :to="to"
-  >
-    <span class="mba-tool-card__icon" aria-hidden="true">{{ icon }}</span>
+  <NuxtLink class="mba-tool-card" :to="to">
+    <span class="mba-tool-card__icon"><MbaIcon :name="icon" /></span>
     <div class="mba-tool-card__content flow">
       <h3>{{ title }}</h3>
       <p>{{ description }}</p>
@@ -45,32 +42,29 @@ defineProps<{
 .mba-tool-card:hover,
 .mba-tool-card:focus-visible {
   border-color: var(--color-primary-600);
-  background: var(--color-surface-subtle);
-  box-shadow: var(--shadow-md);
-  color: var(--color-text);
-  text-decoration: none;
-}
-
-.mba-tool-card--featured {
-  border-top: 3px solid var(--color-brand-red);
   background: var(--color-surface-dark);
+  box-shadow: var(--shadow-md);
   color: var(--color-white);
-}
-
-.mba-tool-card--featured:hover,
-.mba-tool-card--featured:focus-visible {
-  background: var(--color-gray-800);
-  color: var(--color-white);
+  text-decoration: none;
 }
 
 .mba-tool-card__icon {
   display: grid;
-  width: 2.75rem;
-  height: 2.75rem;
+  width: 3.25rem;
+  height: 3.25rem;
   place-items: center;
   border-radius: var(--radius-md);
   background: var(--color-primary-50);
-  font-size: var(--font-size-lg);
+  color: var(--color-primary-700);
+}
+
+.mba-tool-card__icon svg {
+  width: 2rem;
+  height: 2rem;
+}
+
+.mba-tool-card__content h3 {
+  color: inherit;
 }
 
 .mba-tool-card__content {
@@ -88,16 +82,16 @@ defineProps<{
   line-height: 1;
 }
 
-.mba-tool-card--featured .mba-tool-card__content p {
+.mba-tool-card:is(:hover, :focus-visible) .mba-tool-card__content p {
   color: var(--color-gray-200);
 }
 
-.mba-tool-card--featured .mba-tool-card__icon {
+.mba-tool-card:is(:hover, :focus-visible) .mba-tool-card__icon {
   background: var(--color-white);
   color: var(--color-brand-red);
 }
 
-.mba-tool-card--featured .mba-tool-card__arrow {
+.mba-tool-card:is(:hover, :focus-visible) .mba-tool-card__arrow {
   color: var(--color-white);
 }
 </style>

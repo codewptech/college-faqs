@@ -6,11 +6,11 @@ export const germanyGuide: CountryGuideContent = {
   slug: "germany",
   country: "Germany",
   publishedAt: null,
-  lastUpdated: "2026-10-30T20:29:43+05:30",
+  lastUpdated: "2026-11-19T21:46:01+05:30",
   effectiveAt: null,
   seo: {
     title:
-      "Study in Germany: Complete Guide for Indian Students | College FAQs",
+      "Study in Germany: Complete Guide for Indian Students | collegefaqs.com",
     description:
       "Explore studying in Germany: admissions, universities, student visas, budgets, accommodation and career considerations for Indian students.",
   },
@@ -19,7 +19,7 @@ export const germanyGuide: CountryGuideContent = {
   subtitle:
     "APS Certificate, Blocked Account, Tuition-Free Universities & 18-Month Job Visa",
   heroImage: {
-    src: "/editorial/germany-1.webp",
+    src: "https://assets.collegefaqs.com/study-abroad/country-guide/germany-1.png",
     alt: "Reichstag building in Berlin under a blue sky with German flags",
     caption: "Berlin city architecture",
     width: 690,
@@ -42,7 +42,7 @@ export const germanyGuide: CountryGuideContent = {
       blocks: [
         {
           type: "image",
-          src: "/editorial/germany-2.webp",
+          src: "https://assets.collegefaqs.com/study-abroad/country-guide/germany-2.png",
           alt: "Modern glass-fronted university building",
           caption: "Example of contemporary academic facilities",
           width: 679,
@@ -69,27 +69,49 @@ export const germanyGuide: CountryGuideContent = {
     },
     {
       id: "mandatory-verification-aps-blocked-account-visa-process",
-      title: "Mandatory Verification (APS), Blocked Account & Visa Process",
+      title: "APS Verification, Financial Evidence & Visa Process",
       blocks: [
         {
           type: "paragraph",
-          text: "Studying in Germany requires navigating specific mandatory regulatory steps.",
+          text: "Student visa requirements depend on your qualifications, course and funding. Use the German Missions in India checklist for your application category.",
         },
         {
           type: "paragraph",
-          text: "Securing your APS certificate and blocked account are mandatory prerequisites for the German student visa.",
+          text: "APS verification is generally required for applicants with Indian academic qualifications. A blocked account is one accepted way to show funding; eligible alternatives are available.",
         },
         {
           type: "list",
           items: [
             "APS Certificate (Akademische Prüfstelle):",
-            "Mandatory document verification for all Indian degree/certificate holders before applying for a university slot or student visa.",
+            "Generally needed for Indian academic qualifications. Exemptions can include specified PhD/postdoctoral cases, non-Indian qualifications and German/EU public scholarships. Check APS and the visa checklist before assuming an exemption.",
             "Costs ₹18,000 and issues a lifetime-valid digital PDF verifying your Indian academic credentials.",
             "German Blocked Account (Sperrkonto):",
             "Proof of financial resources required for your visa application.",
-            "You must deposit €11,904 per year (€992 per month) into an approved provider (such as Expatrio, Coracle, or Fintiba). Once in Germany, you withdraw up to €992 monthly to cover basic living costs.",
+            "For the blocked-account route, the current checklist specifies €11,904 for the first year, with withdrawals limited to €992 per month. Alternatives include an eligible German/EU scholarship or a formal declaration of commitment from a sponsor in Germany. Check the evidence required for your circumstances.",
             "National Student Visa (Category D):",
-            "Apply through VFS Global upon obtaining your university admission letter, APS certificate, and Blocked Account confirmation.",
+            "Follow the German Missions’ current application procedure with your admission and financial evidence, and APS where applicable.",
+          ],
+        },
+        {
+          type: "paragraph",
+          text: [
+            {
+              text: "APS applicability and exemptions",
+              href: "https://aps-india.de/faqs/",
+            },
+            { text: "; " },
+            {
+              text: "German Missions in India student visa checklist",
+              href: "https://india.diplo.de/in-en/service/2756350-2756350",
+            },
+            { text: "; " },
+            {
+              text: "Federal Foreign Office financing options",
+              href: "https://www.auswaertiges-amt.de/en/visa-service/buergerservice/faq/08-finanzierung/606696",
+            },
+            {
+              text: ". Reviewed 19 November 2026; recheck the checklist before applying.",
+            },
           ],
         },
       ],
@@ -166,7 +188,7 @@ export const germanyGuide: CountryGuideContent = {
       blocks: [
         {
           type: "image",
-          src: "/editorial/germany-3.webp",
+          src: "https://assets.collegefaqs.com/study-abroad/country-guide/germany-3.png",
           alt: "Compact student studio with a bed, kitchenette and desk",
           caption: "Student housing example",
           width: 679,

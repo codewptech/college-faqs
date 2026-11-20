@@ -12,6 +12,9 @@ RUN npm run build
 
 FROM node:24-bookworm-slim AS runtime
 
+ARG SOURCE_REVISION=working-tree
+LABEL org.opencontainers.image.revision=$SOURCE_REVISION
+
 WORKDIR /app
 
 ENV NODE_ENV=production

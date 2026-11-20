@@ -1,0 +1,43 @@
+npm notice run test:all
+npm notice run node tests/run.mjs
+Application-test artifacts: /tmp/college-tests-HtZJfE
+▶ every enquiry form commits its contact and structured details before returning success
+  ✔ mba_mentor (301.234845ms)
+  ✔ mba_predictor (30.320288ms)
+  ✔ mba_application (24.739094ms)
+  ✔ mba_start (21.702847ms)
+  ✔ mba_gdpi (19.6981ms)
+  ✔ engineering_enquiry (16.412961ms)
+  ✔ study_abroad_profile (18.597534ms)
+  ✔ study_abroad_mentor (120.476861ms)
+✔ every enquiry form commits its contact and structured details before returning success (559.94485ms)
+✔ concurrent retries reuse a saved enquiry, conflicts preserve it, and new enquiries remain independent (111.804447ms)
+✔ invalid fields and conditional results produce useful errors without persisting or echoing personal data (225.263652ms)
+✔ HTTP rejects malformed JSON/encoding, unsupported methods, oversized bodies, invalid keys and foreign origins safely (101.554036ms)
+✔ a database write failure returns a safe error, leaves saved data intact and recovers (23.02987ms)
+✔ streamed requests are bounded by size and time without consuming saved-data integrity (10029.000391ms)
+✔ all eight forms have accessible controls and confirm real persisted submissions (12628.435528ms)
+ℹ [Vue warn]: Hydration node mismatch:
+ℹ Hydration completed but contains mismatches.
+✔ without JavaScript, native interactions cannot expose contact details in GET URLs (4183.771882ms)
+✔ validation focuses errors; a pending or failed submission keeps data and retries with the same key (1883.359977ms)
+ℹ [Vue warn]: Hydration node mismatch:
+ℹ Hydration completed but contains mismatches.
+✔ concurrent enquiries retain keyboard focus through every confirmation (1608.104557ms)
+ℹ [Vue warn]: Hydration node mismatch:
+ℹ Hydration completed but contains mismatches.
+✔ score/percentile and Other selections produce actionable validation (1218.25505ms)
+ℹ [Vue warn]: Hydration node mismatch:
+ℹ Hydration completed but contains mismatches.
+✔ mobile navigation works with the keyboard, Escape restores focus, and browser history works (1320.540868ms)
+✔ article anchors and FAQ disclosures are usable with the keyboard (2101.603793ms)
+✔ all public routes server-render usable content and navigation without JavaScript (1287.517651ms)
+✔ an unknown nested route returns an actual 404 and safe HTML (59.96154ms)
+ℹ tests 23
+ℹ suites 0
+ℹ pass 23
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 38000.762071

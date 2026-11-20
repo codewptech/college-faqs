@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import type { NavigationGroup, NavigationItem } from "~~/app/data/navigation";
+import WhatsAppLink from "~~/app/components/navigation/WhatsAppLink.vue";
 
 const props = defineProps<{
   open: boolean;
@@ -89,6 +90,7 @@ watch(
           </NuxtLink>
         </div>
       </div>
+      <WhatsAppLink class="mobile-nav__link" @click="emit('close')" />
     </nav>
   </div>
 </template>

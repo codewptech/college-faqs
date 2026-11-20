@@ -5,9 +5,9 @@ import type { LegalPageContent } from "../types";
 export const termsContent: LegalPageContent = {
   ready: isResourcePublished("/terms-and-conditions"),
   seo: {
-    title: "Terms & Conditions | College FAQs",
+    title: "Terms & Conditions | collegefaqs.com",
     description:
-      "Read the terms governing use of College FAQs, educational guidance, admission assistance, education loan information and related services.",
+      "Read the terms governing use of collegefaqs.com, educational guidance, admission assistance, education loan information and related services.",
   },
   title: "Terms & Conditions",
   publishedAt: "2026-11-01T00:00:00+05:30",

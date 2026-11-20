@@ -53,11 +53,11 @@ useSeoMeta({
   title: () =>
     content.ready && content.seo.title.trim()
       ? content.seo.title
-      : "Study Abroad | College FAQs",
+      : "Study Abroad | collegefaqs.com",
   description: () =>
     content.ready && content.seo.description.trim()
       ? content.seo.description
-      : "Study Abroad | College FAQs",
+      : "Study Abroad | collegefaqs.com",
   robots: () =>
     hasPublishedContent.value ? "index, follow" : "noindex, follow",
 });
@@ -149,9 +149,7 @@ async function submitMentorForm() {
   if (validateMentor() && (await submitMentor())) queueSavedEnquiry("mentor");
 }
 const heroImage: ResponsiveImage = {
-  src: "/editorial/landing-study-hero-768.webp",
-  srcset:
-    "/editorial/landing-study-hero-480.webp 480w, /editorial/landing-study-hero-768.webp 768w, /editorial/landing-study-hero-1024.webp 1024w, /editorial/landing-study-hero-1448.webp 1448w",
+  src: "https://assets.collegefaqs.com/study-abroad/hero-image.png",
   sizes:
     "(min-width: 1280px) 548px, (min-width: 1024px) calc((100vw - 128px) * 0.475), (min-width: 768px) calc((100vw - 88px) * 0.475), calc(100vw - 32px)",
   width: 1448,

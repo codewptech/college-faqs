@@ -1,0 +1,122 @@
+[
+  {
+    "name": "home",
+    "width": 390,
+    "height": 844,
+    "firstInputTop": null
+  },
+  {
+    "name": "about",
+    "width": 390,
+    "height": 844,
+    "firstInputTop": null
+  },
+  {
+    "name": "mba",
+    "width": 390,
+    "height": 844,
+    "firstInputTop": null
+  },
+  {
+    "name": "predictor",
+    "width": 390,
+    "height": 844,
+    "firstInputTop": 658.890625
+  },
+  {
+    "name": "mentor",
+    "width": 390,
+    "height": 844,
+    "firstInputTop": 682.28125
+  },
+  {
+    "name": "home",
+    "width": 768,
+    "height": 1024,
+    "firstInputTop": null
+  },
+  {
+    "name": "about",
+    "width": 768,
+    "height": 1024,
+    "firstInputTop": null
+  },
+  {
+    "name": "mba",
+    "width": 768,
+    "height": 1024,
+    "firstInputTop": null
+  },
+  {
+    "name": "predictor",
+    "width": 768,
+    "height": 1024,
+    "firstInputTop": 565.8125
+  },
+  {
+    "name": "mentor",
+    "width": 768,
+    "height": 1024,
+    "firstInputTop": 605.59375
+  },
+  {
+    "name": "home",
+    "width": 1366,
+    "height": 768,
+    "firstInputTop": null
+  },
+  {
+    "name": "about",
+    "width": 1366,
+    "height": 768,
+    "firstInputTop": null
+  },
+  {
+    "name": "mba",
+    "width": 1366,
+    "height": 768,
+    "firstInputTop": null
+  },
+  {
+    "name": "predictor",
+    "width": 1366,
+    "height": 768,
+    "firstInputTop": 551.53125
+  },
+  {
+    "name": "mentor",
+    "width": 1366,
+    "height": 768,
+    "firstInputTop": 590.21875
+  },
+  {
+    "name": "home",
+    "width": 1440,
+    "height": 900,
+    "firstInputTop": null
+  },
+  {
+    "name": "about",
+    "width": 1440,
+    "height": 900,
+    "firstInputTop": null
+  },
+  {
+    "name": "mba",
+    "width": 1440,
+    "height": 900,
+    "firstInputTop": null
+  },
+  {
+    "name": "predictor",
+    "width": 1440,
+    "height": 900,
+    "firstInputTop": 551.53125
+  },
+  {
+    "name": "mentor",
+    "width": 1440,
+    "height": 900,
+    "firstInputTop": 590.21875
+  }
+]

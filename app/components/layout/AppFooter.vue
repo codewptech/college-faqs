@@ -1,13 +1,10 @@
 <script setup lang="ts">
-import { brandLogoUrl } from "~~/app/data/brandAssets";
+import AppBrand from "~~/app/components/layout/AppBrand.vue";
 import {
   legalNavigation,
   navigationGroups,
   primaryNavigation,
 } from "~~/app/data/navigation";
-
-// Keep the brand usable if the image URL fails to load.
-const footerLogoFailed = ref(false);
 
 const currentYear = new Date().getFullYear();
 
@@ -28,39 +25,7 @@ const explore = computed(() => {
   <footer class="site-footer">
     <div class="container site-footer__main">
       <div class="site-footer__brand-column">
-        <NuxtLink
-          class="site-footer__brand"
-          to="/"
-          aria-label="College FAQs home"
-        >
-          <span
-            class="site-footer__brand-mark"
-            :class="{ 'site-footer__brand-mark--fallback': footerLogoFailed }"
-            aria-hidden="true"
-          >
-            <span v-if="footerLogoFailed" class="site-footer__brand-fallback">
-              CF
-            </span>
-            <img
-              v-else
-              class="site-footer__brand-logo"
-              :src="brandLogoUrl"
-              alt=""
-              width="40"
-              height="40"
-              loading="lazy"
-              decoding="async"
-              @error="footerLogoFailed = true"
-            />
-          </span>
-
-          <span class="site-footer__brand-text">
-            <span class="site-footer__brand-name">College FAQs</span>
-            <span class="site-footer__brand-tagline">
-              Your College Repository
-            </span>
-          </span>
-        </NuxtLink>
+        <AppBrand lazy />
 
         <p class="site-footer__description">
           Explore practical information and guidance for MBA, Engineering, and
@@ -99,7 +64,7 @@ const explore = computed(() => {
 
         <nav class="site-footer__group" aria-labelledby="footer-company-title">
           <h2 id="footer-company-title" class="site-footer__heading">
-            College FAQs
+            collegefaqs.com
           </h2>
 
           <ul class="site-footer__links" role="list">
@@ -116,7 +81,7 @@ const explore = computed(() => {
     <div class="site-footer__bottom">
       <div class="container site-footer__bottom-inner">
         <p class="site-footer__copyright">
-          © {{ currentYear }} College FAQs. All rights reserved.
+          © {{ currentYear }} Octans Edu Services Pvt Ltd. All rights reserved.
         </p>
 
         <nav aria-label="Legal navigation">

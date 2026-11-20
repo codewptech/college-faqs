@@ -6,11 +6,11 @@ export const georgiaGuide: CountryGuideContent = {
   slug: "georgia",
   country: "Georgia",
   publishedAt: null,
-  lastUpdated: "2026-10-30T20:29:43+05:30",
+  lastUpdated: "2026-11-19T21:46:01+05:30",
   effectiveAt: null,
   seo: {
     title:
-      "Study in Georgia: Complete Guide for Indian Students | College FAQs",
+      "Study in Georgia: Complete Guide for Indian Students | collegefaqs.com",
     description:
       "Explore studying in Georgia: admissions, universities, student visas, budgets, accommodation and career considerations for Indian students.",
   },
@@ -18,7 +18,7 @@ export const georgiaGuide: CountryGuideContent = {
   title: "Study in Georgia: Complete Guide for Indian Students",
   subtitle: "D3 Visa, TRP, Cost of Living, Top Universities & Career Pathways",
   heroImage: {
-    src: "/editorial/georgia-3.webp",
+    src: "https://assets.collegefaqs.com/study-abroad/country-guide/georgia-1.png",
     alt: "Multi-storey student housing buildings around a courtyard at dusk",
     caption: "Example of student residential buildings",
     width: 1160,
@@ -188,7 +188,16 @@ export const georgiaGuide: CountryGuideContent = {
         {
           type: "list",
           items: [
-            "Part-Time Work Regulations: Students holding a valid TRP can legally take up part-time employment; however, full-time study (especially in intensive 6-year MBBS programs) leaves limited time for work. Most job options require basic proficiency in Georgian or Russian.",
+            "Paid Work: A study residence permit alone does not authorize employment. Under the rules effective from 1 March 2026, foreign students generally need a separate right to work, an employment agreement and qualifying residence status. The local employer applies for the right to work; self-employed applicants apply themselves. Check your position before starting paid work. Intensive medical study also leaves limited time for employment.",
+            [
+              {
+                text: "Check Georgia’s Labour Migration Law",
+                href: "https://www.matsne.gov.ge/en/document/view/2806732?fullscreen=1&impose=parallelEn",
+              },
+              {
+                text: " (Articles 1, 13³–13⁵ and 17). Specific exemptions apply. The transition to 1 January 2027 concerns workers already actively registered on 1 March 2026; it is not a general exemption for new students. Reviewed 19 November 2026.",
+              },
+            ],
             "Clinical Rotations & Internships: For medical students, 6-year programs incorporate integrated clinical rotations in university-affiliated hospitals.",
             "Medical Licensure Pathways (FMGE / NExT & USMLE):",
             "India: Indian citizens seeking to practise medicine in India after studying abroad must satisfy the NMC’s applicable foreign medical graduate eligibility, programme and licensing requirements. An overseas degree does not itself guarantee Indian registration.",

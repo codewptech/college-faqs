@@ -80,11 +80,11 @@ useSeoMeta({
   title:
     content.ready && content.seo.title.trim()
       ? content.seo.title
-      : "About | College FAQs",
+      : "About | collegefaqs.com",
   description:
     content.ready && content.seo.description.trim()
       ? content.seo.description
-      : "About College FAQs.",
+      : "About collegefaqs.com.",
   robots: content.ready && hasContent ? "index, follow" : "noindex, follow",
 });
 </script>
@@ -93,8 +93,8 @@ useSeoMeta({
   <div class="about-page">
     <PendingResource
       v-if="!hasContent"
-      title="About College FAQs"
-      message="More information about College FAQs is being prepared. In the meantime, explore our programmes and available guidance."
+      title="About collegefaqs.com"
+      message="More information about collegefaqs.com is being prepared. In the meantime, explore our programmes and available guidance."
       action-to="/programs/mba"
       action-label="Explore MBA"
     />
@@ -146,10 +146,13 @@ useSeoMeta({
           </div>
           <div class="about-hero__visual" aria-hidden="true">
             <img
-              src="/placeholders/about-guidance.svg"
+              src="https://assets.collegefaqs.com/about-us/hero-image.png"
+              sizes="(min-width: 1280px) 548px, (min-width: 1024px) calc(47.5vw - 60.8px), (min-width: 656px) 608px, calc(100vw - 32px)"
               alt=""
-              width="760"
-              height="600"
+              width="1448"
+              height="1086"
+              loading="eager"
+              decoding="async"
             />
           </div>
         </div>
@@ -247,7 +250,7 @@ useSeoMeta({
                   <ContentText :value="content.principles.intro!" />
                 </p>
               </div>
-              <ol class="editorial-card-grid" role="list">
+              <ol class="editorial-card-grid about-four-grid" role="list">
                 <li
                   v-for="(principle, index) in principles"
                   :key="index"
@@ -308,7 +311,7 @@ useSeoMeta({
                   <ContentText :value="content.features.intro!" />
                 </p>
               </div>
-              <div class="editorial-card-grid">
+              <div class="editorial-card-grid about-four-grid">
                 <article
                   v-for="(feature, index) in features"
                   :key="index"
@@ -542,6 +545,17 @@ useSeoMeta({
 .about-story__content {
   max-width: var(--content-max);
 }
+.about-four-grid {
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-4);
+}
+.about-four-grid > .editorial-card {
+  gap: var(--space-3);
+  padding: var(--space-4);
+}
+.about-four-grid > .editorial-card:not(.editorial-card--icon) {
+  grid-template-columns: auto minmax(0, 1fr);
+}
 .about-support-icon span {
   width: 0.625rem;
   height: 0.625rem;
@@ -595,8 +609,8 @@ useSeoMeta({
   text-underline-offset: 0.2em;
 }
 @include respond-to(md) {
-  .about-hero__grid {
-    grid-template-columns: minmax(0, 1.05fr) minmax(20rem, 0.95fr);
+  .about-four-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .about-cta__panel {
     grid-template-columns: minmax(0, 1fr) auto;
@@ -606,6 +620,7 @@ useSeoMeta({
 }
 @include respond-to(lg) {
   .about-hero__grid {
+    grid-template-columns: minmax(0, 1.05fr) minmax(20rem, 0.95fr);
     gap: var(--space-16);
   }
 }

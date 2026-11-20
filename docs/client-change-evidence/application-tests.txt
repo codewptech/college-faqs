@@ -1,0 +1,46 @@
+▶ every enquiry form commits its contact and structured details before returning success
+  ✔ mba_mentor (124.567837ms)
+  ✔ mba_predictor (12.307464ms)
+  ✔ mba_application (18.854974ms)
+  ✔ mba_start (10.750272ms)
+  ✔ mba_gdpi (15.879996ms)
+  ✔ engineering_enquiry (12.381234ms)
+  ✔ study_abroad_profile (8.925669ms)
+  ✔ study_abroad_mentor (7.52584ms)
+✔ every enquiry form commits its contact and structured details before returning success (214.29368ms)
+✔ concurrent retries reuse a saved enquiry, conflicts preserve it, and new enquiries remain independent (29.436236ms)
+✔ invalid fields and conditional results produce useful errors without persisting or echoing personal data (61.082103ms)
+✔ HTTP rejects malformed JSON/encoding, unsupported methods, oversized bodies, invalid keys and foreign origins safely (41.481185ms)
+✔ a database write failure returns a safe error, leaves saved data intact and recovers (11.97345ms)
+✔ streamed requests are bounded by size and time without consuming saved-data integrity (10024.506927ms)
+✔ all eight forms have accessible controls and confirm real persisted submissions (9162.400993ms)
+ℹ [Vue warn]: Hydration node mismatch:
+ℹ Hydration completed but contains mismatches.
+✔ without JavaScript, native interactions cannot expose contact details in GET URLs (4267.745631ms)
+✔ validation focuses errors; a pending or failed submission keeps data and retries with the same key (1718.683292ms)
+ℹ [Vue warn]: Hydration node mismatch:
+ℹ Hydration completed but contains mismatches.
+✔ concurrent enquiries retain keyboard focus through every confirmation (1122.874452ms)
+ℹ [Vue warn]: Hydration node mismatch:
+ℹ Hydration completed but contains mismatches.
+✔ score/percentile and Other selections produce actionable validation (1214.157895ms)
+ℹ [Vue warn]: Hydration node mismatch:
+ℹ Hydration completed but contains mismatches.
+✔ mobile navigation works with the keyboard, Escape restores focus, and browser history works (1162.002734ms)
+✔ article anchors and FAQ disclosures are usable with the keyboard (2209.063713ms)
+✔ native Predictor selections survive validation, unrelated edits, row changes and persistence at 1366px (2410.521939ms)
+✔ native Predictor selections survive validation, unrelated edits, row changes and persistence at 390px (2250.624499ms)
+✔ affected layouts fit the requested viewports and expose labeled form inputs immediately (19366.744076ms)
+✔ sticky header, article anchors, desktop dropdowns and tool focus states remain usable (3511.753692ms)
+✔ mobile program dropdowns close on navigation and keep focus visible after Escape and resize (2200.567364ms)
+✔ approved About figures, hero source, WhatsApp contact and Predictor follow-up copy remain consistent (5144.621131ms)
+✔ all public routes server-render usable content and navigation without JavaScript (1023.22448ms)
+✔ an unknown nested route returns an actual 404 and safe HTML (63.717116ms)
+ℹ tests 29
+ℹ suites 0
+ℹ pass 29
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 67729.866073

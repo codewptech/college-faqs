@@ -1,4 +1,4 @@
-# College FAQs — Three-issue global scoped rewrite
+# collegefaqs.com — Three-issue global scoped rewrite
 
 Status: **CANDIDATE / NOT PRODUCTION-VERIFIED**. Do not deploy without running the full test suite, production build, and real-browser regression checks in the intended environment.
 

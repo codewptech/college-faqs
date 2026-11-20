@@ -203,9 +203,8 @@ onBeforeUnmount(() => {
 
 @include respond-to(lg) {
   .content-on-this-page {
-    // The global header scrolls with the document; match the anchor scroll margin.
     position: sticky;
-    top: var(--space-6);
+    top: calc(var(--header-height) + var(--space-6));
   }
 
   .content-on-this-page__desktop {
@@ -217,7 +216,7 @@ onBeforeUnmount(() => {
   }
 
   .content-on-this-page__list {
-    max-height: calc(100dvh - 8rem);
+    max-height: calc(100dvh - var(--header-height) - var(--space-20));
   }
 }
 </style>

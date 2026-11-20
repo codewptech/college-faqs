@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { brandLogoUrl } from "~~/app/data/brandAssets";
+import AppBrand from "~~/app/components/layout/AppBrand.vue";
+import WhatsAppLink from "~~/app/components/navigation/WhatsAppLink.vue";
 import MobileNavigation from "~~/app/components/navigation/MobileNavigation.vue";
 import NavDropdown from "~~/app/components/navigation/NavDropdown.vue";
 import { navigationGroups, primaryNavigation } from "~~/app/data/navigation";
@@ -110,27 +111,7 @@ onBeforeUnmount(() => {
 <template>
   <header ref="headerRef" class="site-header">
     <div class="container site-header__inner">
-      <NuxtLink
-        class="site-brand"
-        to="/"
-        aria-label="College FAQs home"
-        @click="closeDropdowns"
-      >
-        <span class="site-brand__mark" aria-hidden="true">
-          <img
-            class="site-brand__logo"
-            :src="brandLogoUrl"
-            alt=""
-            width="40"
-            height="40"
-          />
-        </span>
-
-        <span class="site-brand__text">
-          <span class="site-brand__name">College FAQs</span>
-          <span class="site-brand__tagline">Your College Repository</span>
-        </span>
-      </NuxtLink>
+      <AppBrand @click="closeDropdowns" />
 
       <nav class="site-nav" aria-label="Primary navigation">
         <NuxtLink
@@ -156,6 +137,7 @@ onBeforeUnmount(() => {
           @toggle="toggleDropdown"
           @close="closeDropdowns"
         />
+        <WhatsAppLink class="site-nav__link" />
       </nav>
 
       <button

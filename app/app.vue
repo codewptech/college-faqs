@@ -10,7 +10,7 @@ useHead(() => ({
 }));
 
 useSeoMeta({
-  ogSiteName: "College FAQs",
+  ogSiteName: "collegefaqs.com",
   ogType: "website",
   ogUrl: () => canonical.value,
 });

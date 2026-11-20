@@ -6,11 +6,11 @@ export const australiaGuide: CountryGuideContent = {
   slug: "australia",
   country: "Australia",
   publishedAt: null,
-  lastUpdated: "2026-10-30T20:29:43+05:30",
+  lastUpdated: "2026-11-19T21:46:01+05:30",
   effectiveAt: null,
   seo: {
     title:
-      "Study in Australia: Complete Guide for Indian Students | College FAQs",
+      "Study in Australia: Complete Guide for Indian Students | collegefaqs.com",
     description:
       "Explore studying in Australia: admissions, universities, student visas, budgets, accommodation and career considerations for Indian students.",
   },
@@ -19,7 +19,7 @@ export const australiaGuide: CountryGuideContent = {
   subtitle:
     "Top Universities, Admissions, Subclass 500 Visa, Budgeting, Accommodation & Post-Study Work Rights (PSWR)",
   heroImage: {
-    src: "/editorial/australia-1.webp",
+    src: "https://assets.collegefaqs.com/study-abroad/country-guide/australia-1.png",
     alt: "University campus with sandstone buildings, a clock tower and green lawns",
     caption: "University campus and grounds",
     width: 640,
@@ -201,7 +201,7 @@ export const australiaGuide: CountryGuideContent = {
       blocks: [
         {
           type: "image",
-          src: "/editorial/australia-2.webp",
+          src: "https://assets.collegefaqs.com/study-abroad/country-guide/australia-2.png",
           alt: "Furnished student studio with a bed, desk and kitchenette",
           caption: "An example of student accommodation",
           width: 541,
@@ -252,19 +252,32 @@ export const australiaGuide: CountryGuideContent = {
         },
         {
           type: "paragraph",
-          text: "Temporary Graduate Visa (Subclass 485) & Post-Study Work Rights",
+          text: "Temporary Graduate Visa (Subclass 485): Post-Higher Education Work Stream",
         },
         {
           type: "paragraph",
-          text: "Upon graduating from an eligible course, international students can apply for the Subclass 485 Post-Study Work stream:",
+          text: "Eligible Indian nationals may apply for the Subclass 485 Post-Higher Education Work stream. Under the Australia–India arrangements, the following stay periods apply, subject to a successful application:",
         },
         {
           type: "list",
           items: [
-            "Bachelor's Degree Graduates: 2-year post-study work visa.",
-            "Master's (Coursework or Research) Graduates: 2-year post-study work visa.",
-            "PhD Graduates: 3-year post-study work visa.",
-            "Regional Australia Bonus: Studying at a regional campus (e.g., Adelaide, Perth, Wollongong, Geelong, Gold Coast) can grant an additional 1 to 2 years on your post-study work visa depending on the regional classification zone.",
+            "Bachelor’s degree (including honours): up to 2 years; first-class honours in STEM, including ICT: up to 3 years.",
+            "Master’s degree (coursework, extended or research): up to 3 years.",
+            "Doctoral degree (PhD): up to 4 years.",
+            "Eligibility includes the Australian study requirement, recent course completion, eligible visa status and English requirements. Applicants generally must be 35 or younger; those using a research master’s or PhD may apply while under 50. A visa or job is not guaranteed.",
+            "Regional study and residence may support a separate Second Post-Higher Education Work stream application; additional stay is not automatic.",
+          ],
+        },
+        {
+          type: "paragraph",
+          text: [
+            {
+              text: "Check Home Affairs’ current stream and eligibility rules",
+              href: "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485/post-higher-education-work",
+            },
+            {
+              text: ". Indian-national durations differ from the general arrangements. Stream changes took effect on 1 July 2024; reviewed 19 November 2026.",
+            },
           ],
         },
       ],
@@ -275,7 +288,7 @@ export const australiaGuide: CountryGuideContent = {
       blocks: [
         {
           type: "image",
-          src: "/editorial/australia-3.webp",
+          src: "https://assets.collegefaqs.com/study-abroad/country-guide/australia-3.png",
           alt: "Students walking along a seaside university campus path",
           caption: "Student life and campus surroundings",
           width: 549,

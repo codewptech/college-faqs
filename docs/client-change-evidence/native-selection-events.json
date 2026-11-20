@@ -1,0 +1,292 @@
+[
+  {
+    "type": "input",
+    "value": "cat",
+    "trusted": true
+  },
+  {
+    "type": "change",
+    "value": "cat",
+    "trusted": true
+  },
+  {
+    "type": "input",
+    "value": "marketing",
+    "trusted": true
+  },
+  {
+    "type": "change",
+    "value": "marketing",
+    "trusted": true
+  },
+  {
+    "type": "input",
+    "value": "finance",
+    "trusted": true
+  },
+  {
+    "type": "change",
+    "value": "finance",
+    "trusted": true
+  },
+  {
+    "type": "input",
+    "value": "cat",
+    "trusted": true
+  },
+  {
+    "type": "change",
+    "value": "cat",
+    "trusted": true
+  },
+  {
+    "type": "input",
+    "value": "xat",
+    "trusted": true
+  },
+  {
+    "type": "change",
+    "value": "xat",
+    "trusted": true
+  },
+  {
+    "type": "input",
+    "value": "cat",
+    "trusted": true
+  },
+  {
+    "type": "change",
+    "value": "cat",
+    "trusted": true
+  },
+  {
+    "type": "input",
+    "value": "xat",
+    "trusted": true
+  },
+  {
+    "type": "change",
+    "value": "xat",
+    "trusted": true
+  },
+  {
+    "type": "input",
+    "value": "cat",
+    "trusted": true
+  },
+  {
+    "type": "change",
+    "value": "cat",
+    "trusted": true
+  },
+  {
+    "type": "input",
+    "value": "xat",
+    "trusted": true
+  },
+  {
+    "type": "change",
+    "value": "xat",
+    "trusted": true
+  },
+  {
+    "type": "input",
+    "value": "cat",
+    "trusted": true
+  },
+  {
+    "type": "change",
+    "value": "cat",
+    "trusted": true
+  },
+  {
+    "type": "input",
+    "value": "xat",
+    "trusted": true
+  },
+  {
+    "type": "change",
+    "value": "xat",
+    "trusted": true
+  },
+  {
+    "type": "input",
+    "value": "cmat",
+    "trusted": true
+  },
+  {
+    "type": "change",
+    "value": "cmat",
+    "trusted": true
+  },
+  {
+    "type": "input",
+    "value": "mat",
+    "trusted": true
+  },
+  {
+    "type": "change",
+    "value": "mat",
+    "trusted": true
+  },
+  {
+    "type": "input",
+    "value": "nmat",
+    "trusted": true
+  },
+  {
+    "type": "change",
+    "value": "nmat",
+    "trusted": true
+  },
+  {
+    "type": "input",
+    "value": "snap",
+    "trusted": true
+  },
+  {
+    "type": "change",
+    "value": "snap",
+    "trusted": true
+  },
+  {
+    "type": "input",
+    "value": "mah-mba-cet",
+    "trusted": true
+  },
+  {
+    "type": "change",
+    "value": "mah-mba-cet",
+    "trusted": true
+  },
+  {
+    "type": "input",
+    "value": "other",
+    "trusted": true
+  },
+  {
+    "type": "change",
+    "value": "other",
+    "trusted": true
+  },
+  {
+    "type": "input",
+    "value": "",
+    "trusted": true
+  },
+  {
+    "type": "change",
+    "value": "",
+    "trusted": true
+  },
+  {
+    "type": "input",
+    "value": "marketing",
+    "trusted": true
+  },
+  {
+    "type": "change",
+    "value": "marketing",
+    "trusted": true
+  },
+  {
+    "type": "input",
+    "value": "finance",
+    "trusted": true
+  },
+  {
+    "type": "change",
+    "value": "finance",
+    "trusted": true
+  },
+  {
+    "type": "input",
+    "value": "human-resources",
+    "trusted": true
+  },
+  {
+    "type": "change",
+    "value": "human-resources",
+    "trusted": true
+  },
+  {
+    "type": "input",
+    "value": "operations",
+    "trusted": true
+  },
+  {
+    "type": "change",
+    "value": "operations",
+    "trusted": true
+  },
+  {
+    "type": "input",
+    "value": "business-analytics",
+    "trusted": true
+  },
+  {
+    "type": "change",
+    "value": "business-analytics",
+    "trusted": true
+  },
+  {
+    "type": "input",
+    "value": "other",
+    "trusted": true
+  },
+  {
+    "type": "change",
+    "value": "other",
+    "trusted": true
+  },
+  {
+    "type": "input",
+    "value": "",
+    "trusted": true
+  },
+  {
+    "type": "change",
+    "value": "",
+    "trusted": true
+  },
+  {
+    "type": "input",
+    "value": "cat",
+    "trusted": true
+  },
+  {
+    "type": "change",
+    "value": "cat",
+    "trusted": true
+  },
+  {
+    "type": "input",
+    "value": "xat",
+    "trusted": true
+  },
+  {
+    "type": "change",
+    "value": "xat",
+    "trusted": true
+  },
+  {
+    "type": "input",
+    "value": "",
+    "trusted": true
+  },
+  {
+    "type": "change",
+    "value": "",
+    "trusted": true
+  },
+  {
+    "type": "input",
+    "value": "cat",
+    "trusted": true
+  },
+  {
+    "type": "change",
+    "value": "cat",
+    "trusted": true
+  }
+]

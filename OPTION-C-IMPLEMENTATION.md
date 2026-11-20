@@ -1,4 +1,4 @@
-# College FAQs — Option C implementation notes
+# collegefaqs.com — Option C implementation notes
 
 This is an issue-driven refactor of the uploaded baseline. Existing APIs, PostgreSQL/Prisma schema, all eight form contracts and external image URLs are intentionally unchanged. **Do not overwrite your production `.env` with anything from this archive.**
 

@@ -1,4 +1,4 @@
-# Independent Repository Audit — College FAQs
+# Independent Repository Audit — collegefaqs.com
 
 Audit date: **1 November 2026 (Asia/Kolkata)**. Repository: `/mnt/data/dcode/college-faqs`. Starting branch: `main`, HEAD `d7a9f535d6ed8107fa7d1f97b91ad3b865d9c338`.
 
@@ -27,7 +27,7 @@ Confidence is **high** for repository configuration, current browser behavior, a
 
 ### Purpose and implementation
 
-College FAQs provides MBA, Engineering, Study Abroad, admission, loan and FAQ guidance. MBA tools collect requests for mentoring, prediction-related guidance, applications and interview preparation. The implemented predictor saves an enquiry; it does not calculate college predictions. Coupons and College Updates deliberately render empty states. Study Abroad includes nine destination guides, destination selection, profile evaluation and mentoring forms. About, legal and Explore pages render typed editorial content.
+collegefaqs.com provides MBA, Engineering, Study Abroad, admission, loan and FAQ guidance. MBA tools collect requests for mentoring, prediction-related guidance, applications and interview preparation. The implemented predictor saves an enquiry; it does not calculate college predictions. Coupons and College Updates deliberately render empty states. Study Abroad includes nine destination guides, destination selection, profile evaluation and mentoring forms. About, legal and Explore pages render typed editorial content.
 
 | Area                    | Independently observed implementation                                                                                             |
 | ----------------------- | --------------------------------------------------------------------------------------------------------------------------------- |
@@ -365,11 +365,11 @@ Live npm audit reported 17 affected package names, including propagated parent p
 - **Affected files:** `app/components/layout/AppHeader.vue:115-144`, `app/components/layout/AppFooter.vue:31-62`.
 - **Routes/features:** Header/footer home links on all routes; speech-control naming.
 
-Axe reports `label-content-name-mismatch` for both links in every run: their explicit accessible name is “College FAQs home”, while visible text also contains the smaller tagline “Your College Repository”. Chrome's accessibility tree confirmed that `aria-label` supersedes those contents.
+Axe reports `label-content-name-mismatch` for both links in every run: their explicit accessible name is “collegefaqs.com home”, while visible text also contains the smaller tagline “Your College Repository”. Chrome's accessibility tree confirmed that `aria-label` supersedes those contents.
 
 **Reproduction:** Inspect either link's computed accessible name and visible content, or repeat axe at 390/1440px. This is 104 repeated node instances, not 104 separate defects.
 
-**Impact/root cause:** If the whole visible brand/tagline is treated as the operative label, the accessible name omits part of it. However, “College FAQs” already appears verbatim and the tagline may be descriptive rather than part of the operative label. No actual speech-control failure was tested. [W3C Label in Name guidance](https://www.w3.org/WAI/WCAG22/Understanding/label-in-name.html) requires identifying the label rather than assuming every nearby description belongs to it.
+**Impact/root cause:** If the whole visible brand/tagline is treated as the operative label, the accessible name omits part of it. However, “collegefaqs.com” already appears verbatim and the tagline may be descriptive rather than part of the operative label. No actual speech-control failure was tested. [W3C Label in Name guidance](https://www.w3.org/WAI/WCAG22/Understanding/label-in-name.html) requires identifying the label rather than assuming every nearby description belongs to it.
 
 **Recommended next verification:** Manually review the intended label and speech interaction before deciding whether a correction is needed. Do not adopt axe's “serious” impact as an independently confirmed audit severity.
 

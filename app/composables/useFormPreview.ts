@@ -31,6 +31,8 @@ export function useFormPreview() {
   function clearError(event: Event) {
     const target = event.target;
 
+    if (event.type === "input" && target instanceof HTMLSelectElement) return;
+
     if (
       target instanceof HTMLInputElement ||
       target instanceof HTMLSelectElement ||

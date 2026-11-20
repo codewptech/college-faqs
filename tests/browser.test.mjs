@@ -3,6 +3,7 @@ import { test } from "node:test";
 import { context } from "./helpers/context.mjs";
 import { openBrowserTab } from "./helpers/cdp.mjs";
 import { forms } from "./fixtures.mjs";
+import { pointerClick } from "./helpers/interaction.mjs";
 
 const formAt = (fixture = forms[0]) => {
   if (fixture.form.startsWith("study_abroad_")) {
@@ -65,21 +66,7 @@ async function fill(tab, fixture, extra = {}) {
   })()`);
 }
 async function click(tab, selector) {
-  const position = await tab.evaluate(
-    `(() => { const e=${selector}; e.scrollIntoView({block:'center',behavior:'instant'}); const r=e.getBoundingClientRect();return{x:r.x+r.width/2,y:r.y+r.height/2}; })()`,
-  );
-  await tab.send("Input.dispatchMouseEvent", {
-    type: "mousePressed",
-    ...position,
-    button: "left",
-    clickCount: 1,
-  });
-  await tab.send("Input.dispatchMouseEvent", {
-    type: "mouseReleased",
-    ...position,
-    button: "left",
-    clickCount: 1,
-  });
+  await pointerClick(tab, selector);
 }
 const submit = (tab, fixture) =>
   click(tab, `${formAt(fixture)}.querySelector('[type=submit]')`);
@@ -367,6 +354,16 @@ test("concurrent enquiries retain keyboard focus through every confirmation", as
 
 test("score/percentile and Other selections produce actionable validation", async (t) => {
   const tab = await browser(t);
+  const responses = [];
+  tab.on("Network.responseReceived", async ({ response, requestId }) => {
+    if (response.url === `${context.origin}/api/submissions`) {
+      const result = await tab.send("Network.getResponseBody", { requestId });
+      responses.push({
+        status: response.status,
+        body: JSON.parse(result.body),
+      });
+    }
+  });
   const fixture = forms[1];
   await visit(tab, fixture);
   await fill(tab, fixture, {
@@ -394,7 +391,19 @@ test("score/percentile and Other selections produce actionable validation", asyn
     "exams[0][percentile]": "0",
   });
   await submit(tab);
-  await tab.waitFor(`!!${dialog}`);
+  try {
+    await tab.waitFor(`!!${dialog}`);
+  } catch (error) {
+    t.diagnostic(
+      JSON.stringify({
+        responses,
+        validation: await tab.evaluate(
+          "[...document.querySelectorAll('.form-error')].map(element=>element.textContent)",
+        ),
+      }),
+    );
+    throw error;
+  }
 });
 
 test("mobile navigation works with the keyboard, Escape restores focus, and browser history works", async (t) => {

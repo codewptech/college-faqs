@@ -6,9 +6,9 @@ const isNotFound = computed(() => props.error.statusCode === 404);
 
 useSeoMeta({
   title: () =>
-    `${isNotFound.value ? "Page not found" : "Something went wrong"} | College FAQs`,
+    `${isNotFound.value ? "Page not found" : "Something went wrong"} | collegefaqs.com`,
   description:
-    "Return to College FAQs and explore college programs, admission guidance and FAQs.",
+    "Return to collegefaqs.com and explore college programs, admission guidance and FAQs.",
   robots: "noindex, nofollow",
 });
 
@@ -22,7 +22,7 @@ function recover() {
     <section class="section section--subtle">
       <div class="container container--narrow error-content flow">
         <p class="mba-page-eyebrow">
-          College FAQs · {{ isNotFound ? "404" : "Error" }}
+          collegefaqs.com · {{ isNotFound ? "404" : "Error" }}
         </p>
         <h1>
           {{

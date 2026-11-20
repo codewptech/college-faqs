@@ -1,22 +1,23 @@
-# College FAQs
+# collegefaqs.com
 
-College FAQs is a Nuxt 4 application for MBA, Engineering, Study Abroad, admission guidance, education-loan guidance, FAQs, and related student-facing tools. It includes eight enquiry forms, the existing Nitro submission API, a Prisma 6.19.3 PostgreSQL schema, and shared Zod 4.6.7 validation. The owner intentionally removed the migration folder; that deletion is preserved. Repository migration commands cannot provision a fresh database without separately reviewed and authorized migration artifacts.
+collegefaqs.com is a Nuxt 4 application for MBA, Engineering, Study Abroad, admission guidance, education-loan guidance, FAQs, and related student-facing tools. It includes eight enquiry forms, the existing Nitro submission API, a Prisma 6.19.3 PostgreSQL schema, and shared Zod 4.6.7 validation. The checked-in `prisma/migrations/20261102072913_init` migration provisions the eight-model schema in a fresh disposable database. Existing or live database changes require a separate reviewed and authorized plan.
 
 ## Stack and setup
 
-Nuxt 4, Vue 3, TypeScript, server-side rendering, Sass, Nitro, PostgreSQL, Prisma, and Zod. The UI uses centralized design tokens and reusable components without a UI framework. Editorial and responsive landing images are local; the existing brand logo uses the external asset host.
+Nuxt 4, Vue 3, TypeScript, server-side rendering, Sass, Nitro, PostgreSQL, Prisma, and Zod. The UI uses centralized design tokens and reusable components without a UI framework. Editorial images, responsive landing images, and the approved brand symbol are local.
 
-Use Node.js 24, matching the Dockerfile. The repository includes `package-lock.json` and a non-secret `.env.example`; actual `.env` values and database credentials remain private. Install from the existing lockfile. Use the example to prepare your own development configuration without overwriting an existing private `.env`. Historical Phase B reports describe earlier snapshots; current runtime instructions are in [submission runtime verification](docs/submission-runtime-verification-v1.md).
+Use Node.js 24, matching the Dockerfile. The repository includes `package-lock.json` and a non-secret `.env.example`; actual `.env` values and database credentials remain private. Install from the existing lockfile. Use the example to prepare your own development configuration without overwriting an existing private `.env`. Historical reports describe earlier snapshots; current deployment and database instructions are in [release and database operations](docs/release-and-database-operations.md).
 
 After configuring your own private environment:
 
 ```bash
 npm ci
-npm run db:generate
 npm run dev
 ```
 
-The development server normally runs at `http://localhost:3000`. Production commands:
+The development server normally runs at `http://localhost:3000`. The development command generates Prisma Client before starting Nuxt. Nuxt loads a private root `.env` for development. For a submission 503, run `npm run db:check:dev` from the same project directory and see [the 503 runbook](docs/release-and-database-operations.md#diagnosing-a-development-submission-503).
+
+Production commands:
 
 ```bash
 npm run build
@@ -33,9 +34,9 @@ The server-side configuration contract is:
 
 Compose explicitly requires the first two variables. Its container listens on `0.0.0.0:3002`; the host publishes `127.0.0.1:3002`. The public HTTPS origin is separate from that internal HTTP upstream. Submission checks do not trust uncontrolled forwarded headers. Setting a host `.env` alone does not forward undeclared variables into a container. These repository settings have not been applied to production.
 
-Production uses **Neon managed PostgreSQL** with the Nuxt/Nitro application on the existing VPS behind Docker/Nginx and canonical HTTPS WWW. No permanent VPS PostgreSQL service is intended. This is the owner-selected architecture; actual Neon configuration has not been inspected. Obtain pooled runtime and direct administrative URLs for the same intended Neon branch/database; keep the direct credential outside the running application container. See [technical closure and release gates](docs/technical-closure-and-release-gates-v1.md) for TLS, provisioning and approval boundaries.
+Production uses **Neon managed PostgreSQL** with the Nuxt/Nitro application on the existing VPS behind Docker/Nginx and canonical HTTPS WWW. No permanent VPS PostgreSQL service is intended. This is the owner-selected architecture; actual Neon configuration has not been inspected. Obtain pooled runtime and direct administrative URLs for the same intended Neon branch/database; keep the direct credential outside the running application container. See [release and database operations](docs/release-and-database-operations.md) for current provisioning and approval boundaries; the dated technical closure report retains its historical TLS assessment.
 
-For an authorized target, `node scripts/check-submission-readiness.mjs` provides a private, read-only, five-second-bounded catalog check. Supply its environment explicitly; it does not load `.env` or publish a database-debug endpoint. It checks the eight models' column types/lengths/nullability, UUID/time defaults, primary/idempotency keys and SELECT/INSERT/schema/function grants. RLS requires separate review. It does not prove actual writes, arbitrary constraints/triggers, TLS posture, full schema equality or migration history. Neon cold-start delays can require warming/retrying this conservative five-second probe. The script runs from a prepared source checkout with Prisma Client; it is not copied into the runtime image. `/api/health` remains liveness only.
+For an authorized target, `node scripts/check-submission-readiness.mjs` provides a private, read-only, five-second-bounded catalog check. Supply its environment explicitly; it does not load `.env` or publish a database-debug endpoint. It checks the eight models' column types/lengths/nullability, UUID/time defaults, primary/idempotency keys and SELECT/INSERT/schema/function grants. RLS requires separate review. It does not prove actual writes, arbitrary constraints/triggers, TLS posture, full schema equality or migration history. Neon cold-start delays can require warming/retrying this conservative five-second probe. The build packages this same probe under `.output/server/private/scripts/`; deployment runs it inside the application container with the application’s `DATABASE_URL`, role and network path. `DIRECT_URL` cannot substitute for that connection. `/api/health` remains liveness only. See [release and database operations](docs/release-and-database-operations.md).
 
 ## Main structure
 
@@ -48,7 +49,7 @@ For an authorized target, `node scripts/check-submission-readiness.mjs` provides
 - `shared/submission-contracts.ts`: authoritative Zod validation and normalization for all eight forms.
 - `server/api/submissions.ts`: public POST-only enquiry submission entry point.
 - `server/utils/`: request protections, explicit persistence mapping, and server-only Prisma access.
-- `prisma/schema.prisma`: eight dedicated enquiry models; the intentionally deleted migration folder remains absent.
+- `prisma/schema.prisma` and `prisma/migrations/`: eight dedicated enquiry models and the checked-in initial migration.
 - `tests/`: general application tests against real HTTP, browser and disposable PostgreSQL interfaces.
 - `app/data/navigation.ts`: public navigation structure.
 - `app/data/studyDestinations.ts`: Study Abroad destination names and route identifiers.
@@ -97,7 +98,7 @@ Country guides: USA, UK, Canada, Australia, France, Germany, Malaysia, UAE, and 
 
 Keep unavailable media as local, replaceable artwork with dimensions and appropriate alt text. Decorative illustrations use empty alt text; below-the-fold images load lazily where appropriate. Do not publish sample testimonials, coupons, announcements, functional QR codes, contact details, statistics, legal wording, or destination facts as verified content unless they have been explicitly approved for publication.
 
-The seven existing landing illustrations have local WebP variants at 480, 768, 1024 and 1448px in the existing `public/editorial` path. Their consuming pages own typed `src`/`srcset`/`sizes`/dimension/alt metadata. Home cards retain lazy loading; hero artwork and cropping are preserved. The nine country overview assets and external host configuration are unchanged. No external asset upload was performed.
+The seven existing landing illustrations have local WebP variants at 480, 768, 1024 and 1448px in the existing `public/editorial` path. The approved About hero also has local 480/768/1024/1448px WebP derivatives; its approved remote PNG remains the canonical fallback. Consuming pages own `src`/`srcset`/`sizes`/dimension/alt metadata. Home cards retain lazy loading; hero artwork and cropping are preserved. The nine country overview assets and external host configuration are unchanged. No external asset upload was performed.
 
 ## Form submissions
 
@@ -122,8 +123,8 @@ npm run check:all
 
 Prerequisites are **Linux, Node 24, Chrome and PostgreSQL test infrastructure**. Chrome defaults to `google-chrome`; set `CHROME_PATH` if needed. For local PostgreSQL, set `PG_BIN` to an existing PostgreSQL 18 binary directory; the suite initializes and stops its own private temporary cluster automatically. CI instead supplies `TEST_POSTGRES_URL` for its dedicated PostgreSQL 18.6 service. Only loopback test credentials (`college_test` / `synthetic-only`) are accepted; the runner creates a fresh random test database, verifies its identity/emptiness before provisioning, and drops only that database. No existing user database or repository migration history is used. Missing prerequisites fail visibly; browser/database coverage is never silently skipped. Temporary logs are printed under `/tmp/college-tests-*`; owned processes/databases are cleaned up on success or failure.
 
-The CI job is checkout → Node setup → `npm ci` → **Application tests** (`npm run test:all`) → **Technical checks** (`npm run check:all`). Its PostgreSQL service is disposable test infrastructure, separate from VPS/Docker application hosting and Neon production storage. Existing deployment triggers, permissions, environment, secrets, exact-commit safeguards, Docker commands and health checks remain intact. Local verification does not establish that GitHub-hosted CI or production deployment passed.
+The CI job is checkout → Node setup → `npm ci` → **Application tests** (`npm run test:all`) → **Technical checks** (`npm run check:all`). Its PostgreSQL service is disposable test infrastructure, separate from VPS/Docker application hosting and Neon production storage. The deploy job still requires successful CI. It archives the selected immutable SHA into an isolated context, retains the `college-faqs` Compose project and separately managed runtime `.env`, then checks liveness and private enquiry readiness before accepting the release. Local verification does not establish that GitHub-hosted CI or production deployment passed.
 
-The approved pinned Golar checker remains in `scripts/typecheck.mjs`, invoked by `typecheck:vue` inside `check:all`. Its native TypeScript engine is separately versioned from the application's TypeScript 7.0.2; Nuxt's existing dependency-declaration checking limitations still apply. Existing standalone development/build/schema commands remain available. `scripts/check-submission-readiness.mjs` and its catalog helper are private operational tools requiring separately authorized target access; they are intentionally excluded from automatic verification. Migrations, db push/reset, deployment and production probes are never part of either consolidated command.
+The approved pinned Golar checker remains in `scripts/typecheck.mjs`, invoked by `typecheck:vue` inside `check:all`. Its native TypeScript engine is separately versioned from the application's TypeScript 7.0.2; Nuxt's existing dependency-declaration checking limitations still apply. Existing standalone development/build/schema commands remain available. `scripts/check-submission-readiness.mjs` and its catalog helper are private operational tools. The suite tests the release gate against disposable targets; deployment runs the probe inside the application container. Live target access still requires authorization. Migrations, db push/reset, deployment and production probes are never part of either consolidated command.
 
-Earlier audit/implementation reports are historical records and retain their original commands; this README describes the current testing interface. The intentional `prisma/migrations` deletion, unchanged eight-model contract, Neon provisioning approval boundary and outstanding operational/security risk decisions remain documented in [technical closure and release gates](docs/technical-closure-and-release-gates-v1.md). Manual UI/UX review remains separately deferred.
+Earlier dated audit/implementation reports describe their own revisions, including a former migration deletion; they retain their historical text. For the current checked-in migration, fresh disposable setup, release path and live approval boundary, use [release and database operations](docs/release-and-database-operations.md). Hosted production verification remains separate from local verification.

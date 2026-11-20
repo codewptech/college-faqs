@@ -9,7 +9,8 @@ export const franceGuide: CountryGuideContent = {
   lastUpdated: "2026-10-30T20:29:43+05:30",
   effectiveAt: null,
   seo: {
-    title: "Study in France: Complete Guide for Indian Students | College FAQs",
+    title:
+      "Study in France: Complete Guide for Indian Students | collegefaqs.com",
     description:
       "Explore studying in France: admissions, universities, student visas, budgets, accommodation and career considerations for Indian students.",
   },
@@ -18,7 +19,7 @@ export const franceGuide: CountryGuideContent = {
   subtitle:
     "Campus France, Visa, Housing Subsidies (CAF), Budget & Career Options",
   heroImage: {
-    src: "/editorial/france-1.webp",
+    src: "https://assets.collegefaqs.com/study-abroad/country-guide/france-1.png",
     alt: "Les Invalides building and its gold-domed roof in Paris",
     caption: "Parisian architecture and student life",
     width: 547,
@@ -158,7 +159,7 @@ export const franceGuide: CountryGuideContent = {
       blocks: [
         {
           type: "image",
-          src: "/editorial/france-2.webp",
+          src: "https://assets.collegefaqs.com/study-abroad/country-guide/france-2.png",
           alt: "Student room with a bed and writing desk",
           caption: "Example of student accommodation in France",
           width: 680,

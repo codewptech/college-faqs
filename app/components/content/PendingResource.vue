@@ -7,7 +7,7 @@ withDefaults(
     actionTo?: string;
     actionLabel?: string;
   }>(),
-  { eyebrow: "College FAQs" },
+  { eyebrow: "collegefaqs.com" },
 );
 </script>
 

@@ -9,7 +9,8 @@ export const ukGuide: CountryGuideContent = {
   lastUpdated: "2026-10-30T20:29:43+05:30",
   effectiveAt: null,
   seo: {
-    title: "Study in the UK: Complete Guide for Indian Students | College FAQs",
+    title:
+      "Study in the UK: Complete Guide for Indian Students | collegefaqs.com",
     description:
       "Explore studying in the United Kingdom: admissions, universities, student visas, budgets, accommodation and career considerations for Indian students.",
   },
@@ -17,7 +18,7 @@ export const ukGuide: CountryGuideContent = {
   title: "Study in the UK: Complete Guide for Indian Students",
   subtitle: "Costs, Scholarships, Accommodation & Careers",
   heroImage: {
-    src: "/editorial/uk-1.webp",
+    src: "https://assets.collegefaqs.com/study-abroad/country-guide/uk-1.png",
     alt: "Historic red-brick university building with a lawn under a blue sky",
     caption: "Historic university architecture",
     width: 362,
@@ -43,7 +44,7 @@ export const ukGuide: CountryGuideContent = {
         },
         {
           type: "image",
-          src: "/editorial/uk-2.webp",
+          src: "https://assets.collegefaqs.com/study-abroad/country-guide/uk-2.png",
           alt: "Students working at desks in a traditional university library",
           caption: "University library study spaces",
           width: 410,
@@ -104,7 +105,7 @@ export const ukGuide: CountryGuideContent = {
         },
         {
           type: "image",
-          src: "/editorial/uk-3.webp",
+          src: "https://assets.collegefaqs.com/study-abroad/country-guide/uk-3.png",
           alt: "Bright furnished student bedroom with a desk and shelving",
           caption: "Example of purpose-built student accommodation",
           width: 421,

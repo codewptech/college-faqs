@@ -48,15 +48,15 @@ export const aboutContent: AboutContent = {
   lastUpdated: null,
   effectiveAt: null,
   seo: {
-    title: "About College FAQs | Student-Focused Education Guidance",
+    title: "About collegefaqs.com | Student-Focused Education Guidance",
     description:
-      "College FAQs, a venture of Octans Edu Services Pvt. Ltd., supports students exploring colleges, courses, admissions and education finance in India and abroad.",
+      "collegefaqs.com, a venture of Octans Edu Services Pvt. Ltd., supports students exploring colleges, courses, admissions and education finance in India and abroad.",
   },
   eyebrow: "Who we are",
-  title: "About College FAQs",
+  title: "About collegefaqs.com",
   intro: [
-    "CollegeFAQs.com, a venture of Octans Edu Services Pvt. Ltd., is a student-focused education platform helping students make informed decisions about colleges, courses and career opportunities in India and abroad.",
-    "With 10+ years of experience in education counselling, we have helped thousands of students navigate the complex process of choosing the right course and college.",
+    "collegefaqs.com, a venture of Octans Edu Services Pvt. Ltd., is a student-focused education platform dedicated to helping students make informed decisions about colleges, courses, and career opportunities in India and Abroad.",
+    "With over 10 years of experience in education counselling, we have helped 1,000+ students navigate the often complex process of choosing the right course, college, and career path.",
   ],
   heroLinks: [
     {
@@ -90,7 +90,7 @@ export const aboutContent: AboutContent = {
   ],
   principles: {
     eyebrow: "Our approach",
-    title: "Why students choose College FAQs",
+    title: "Why students choose collegefaqs.com",
     intro:
       "Education decisions are personal. Our team helps students compare options with relevant information and practical guidance.",
     items: [
@@ -165,14 +165,14 @@ export const aboutContent: AboutContent = {
     ],
   },
   statistics: {
-    title: "College FAQs at a glance",
+    title: "collegefaqs.com at a glance",
     items: [
       {
         value: "10+",
         label: "Years in education counselling",
       },
       {
-        value: "1,000+",
+        value: "500+",
         label: "Institutions covered by the team’s information",
       },
       {
@@ -184,7 +184,7 @@ export const aboutContent: AboutContent = {
         label: "Education streams",
       },
       {
-        value: "Thousands",
+        value: "1,500+",
         label: "Students guided",
       },
     ],

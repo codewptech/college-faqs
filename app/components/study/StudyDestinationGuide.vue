@@ -34,7 +34,7 @@ useSeoMeta({
   title: () =>
     props.guide.ready && props.guide.seo.title.trim()
       ? props.guide.seo.title
-      : `${props.guide.country} Study Guide | College FAQs`,
+      : `${props.guide.country} Study Guide | collegefaqs.com`,
   description: () =>
     props.guide.ready && props.guide.seo.description.trim()
       ? props.guide.seo.description

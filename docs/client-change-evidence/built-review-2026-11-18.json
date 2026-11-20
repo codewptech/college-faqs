@@ -1,0 +1,53 @@
+{
+  "date": "2026-11-18",
+  "build": "npm run check:all",
+  "localOrigin": "http://127.0.0.1:4318",
+  "logo": [
+    {
+      "width": 1366,
+      "logos": [
+        {
+          "src": "/brand/college-faqs-mark.png",
+          "width": 108,
+          "height": 126
+        },
+        {
+          "src": "/brand/college-faqs-mark.png",
+          "width": 108,
+          "height": 126
+        }
+      ],
+      "unconfiguredWhatsAppHidden": true
+    },
+    {
+      "width": 390,
+      "logos": [
+        {
+          "src": "/brand/college-faqs-mark.png",
+          "width": 108,
+          "height": 126
+        },
+        {
+          "src": "/brand/college-faqs-mark.png",
+          "width": 108,
+          "height": 126
+        }
+      ],
+      "unconfiguredWhatsAppHidden": true
+    }
+  ],
+  "disclosures": [
+    {
+      "route": "college-predictor",
+      "legalBeforeButton": true,
+      "submitText": "Check college possibilities"
+    },
+    {
+      "route": "talk-to-mentor",
+      "legalBeforeButton": false,
+      "submitText": "Request callback"
+    }
+  ],
+  "uncaughtErrors": [],
+  "hydrationWarnings": []
+}

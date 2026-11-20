@@ -44,7 +44,7 @@ type AdmissionGuideContent = {
 export const admissionGuideContent: AdmissionGuideContent = {
   ready: isResourcePublished("/explore/admission-guide"),
   publishedAt: null,
-  lastUpdated: "2026-10-30T20:29:43+05:30",
+  lastUpdated: "2026-11-19T21:46:01+05:30",
   effectiveAt: null,
   seo: {
     title: "College Admission Guide | Eligibility, Exams and Applications",
@@ -197,7 +197,7 @@ export const admissionGuideContent: AdmissionGuideContent = {
         },
         {
           type: "image",
-          src: "/editorial/admission-1.webp",
+          src: "https://assets.collegefaqs.com/explore/admission-guide-2.png",
           alt: "Quick reference chart grouping Indian courses and entrance tests: engineering (JEE Main, JEE Advanced, GATE), management (CAT, MAT, CMAT, XAT), medicine (NEET), law (CLAT, AILET), arts and science (CUET), and design or architecture (NID DAT, NIFT, UCEED, NATA)",
           caption: "Illustrative course and examination reference chart",
           width: 1160,
@@ -265,7 +265,7 @@ export const admissionGuideContent: AdmissionGuideContent = {
         },
         {
           type: "paragraph",
-          text: "Not sure which admission route is right for you? Get personalised guidance based on your rank, eligibility, course and college preferences. [Talk to a Counsellor]",
+          text: "Not sure which admission route is right for you? Get personalised guidance based on your rank, eligibility, course and college preferences.",
         },
       ],
     },

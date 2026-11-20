@@ -10,7 +10,7 @@ export const uaeGuide: CountryGuideContent = {
   effectiveAt: null,
   seo: {
     title:
-      "Study in the UAE: Complete Guide for Indian Students | College FAQs",
+      "Study in the UAE: Complete Guide for Indian Students | collegefaqs.com",
     description:
       "Explore studying in the United Arab Emirates: admissions, universities, student visas, budgets, accommodation and career considerations for Indian students.",
   },
@@ -18,7 +18,7 @@ export const uaeGuide: CountryGuideContent = {
   title: "Study in the UAE: Complete Guide for Indian Students",
   subtitle: "Campus Options, Admissions, Visa, Housing & Career Opportunities",
   heroImage: {
-    src: "/editorial/uae-1.webp",
+    src: "https://assets.collegefaqs.com/study-abroad/country-guide/uae-1.png",
     alt: "Burj Khalifa and illuminated Dubai skyline at night",
     caption: "Dubai skyline",
     width: 715,
@@ -41,7 +41,7 @@ export const uaeGuide: CountryGuideContent = {
       blocks: [
         {
           type: "image",
-          src: "/editorial/uae-2.webp",
+          src: "https://assets.collegefaqs.com/study-abroad/country-guide/uae-2.png",
           alt: "Modern curved university campus architecture",
           caption: "Contemporary campus facilities",
           width: 594,
@@ -197,7 +197,7 @@ export const uaeGuide: CountryGuideContent = {
       blocks: [
         {
           type: "image",
-          src: "/editorial/uae-3.webp",
+          src: "https://assets.collegefaqs.com/study-abroad/country-guide/uae-3.png",
           alt: "Compact student room with a blue accent wall, desk and bed",
           caption: "Example of student accommodation",
           width: 596,

@@ -7,11 +7,11 @@ useSeoMeta({
   title: () =>
     content.ready && content.seo.title.trim()
       ? content.seo.title
-      : "Privacy Policy | College FAQs",
+      : "Privacy Policy | collegefaqs.com",
   description: () =>
     content.ready && content.seo.description.trim()
       ? content.seo.description
-      : "Privacy Policy | College FAQs",
+      : "Privacy Policy | collegefaqs.com",
   robots: () =>
     content.ready && hasLegalPageContent(content)
       ? "index, follow"

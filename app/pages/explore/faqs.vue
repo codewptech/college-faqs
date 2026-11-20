@@ -39,9 +39,11 @@ const hasContent = computed(
 );
 
 useSeoMeta({
-  title: (content.ready && content.seo.title.trim()) || "FAQs | College FAQs",
+  title:
+    (content.ready && content.seo.title.trim()) || "FAQs | collegefaqs.com",
   description:
-    (content.ready && content.seo.description.trim()) || "FAQs | College FAQs",
+    (content.ready && content.seo.description.trim()) ||
+    "FAQs | collegefaqs.com",
   robots: () =>
     content.ready && hasContent.value ? "index, follow" : "noindex, follow",
 });
@@ -61,7 +63,7 @@ useSeoMeta({
         :eyebrow="content.eyebrow"
         :title="content.title.trim() || 'FAQs'"
         :description="content.ready ? content.subtitle : undefined"
-        image="/placeholders/faqs.svg"
+        image="https://assets.collegefaqs.com/explore/faqs.png"
         image-alt=""
       >
         <template #actions>

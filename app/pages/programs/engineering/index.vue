@@ -7,9 +7,9 @@ import FormDisclosure from "~~/app/components/ui/FormDisclosure.vue";
 import FormAvailability from "~~/app/components/ui/FormAvailability.vue";
 import { useFormPreview } from "~~/app/composables/useFormPreview";
 useSeoMeta({
-  title: "Engineering Admission Guidance | College FAQs",
+  title: "Engineering Admission Guidance | collegefaqs.com",
   description:
-    "Explore Engineering admission guidance, branch and college-selection factors, application support, and personal counselling with College FAQs.",
+    "Explore Engineering admission guidance, branch and college-selection factors, application support, and personal counselling with collegefaqs.com.",
 });
 
 const decisionFactors = [
@@ -84,9 +84,7 @@ async function submitForm() {
   if (validate() && (await submit())) successDialogOpen.value = true;
 }
 const heroImage: ResponsiveImage = {
-  src: "/editorial/landing-engineering-hero-768.webp",
-  srcset:
-    "/editorial/landing-engineering-hero-480.webp 480w, /editorial/landing-engineering-hero-768.webp 768w, /editorial/landing-engineering-hero-1024.webp 1024w, /editorial/landing-engineering-hero-1448.webp 1448w",
+  src: "https://assets.collegefaqs.com/engineering/hero-image.png",
   sizes:
     "(min-width: 1280px) 548px, (min-width: 1024px) calc((100vw - 128px) * 0.475), (min-width: 768px) calc((100vw - 88px) * 0.475), calc(100vw - 32px)",
   width: 1448,

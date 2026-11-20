@@ -20,7 +20,15 @@ body {
 }
 
 [id] {
-  scroll-margin-top: var(--space-6);
+  scroll-margin-top: calc(var(--header-height) + var(--space-6));
+}
+
+:where(h2, h3)[id] {
+  scroll-margin-top: calc(var(--header-height) + var(--space-12));
+}
+
+:where(input, select, textarea, button, a) {
+  scroll-margin-top: calc(var(--header-height) + var(--space-6));
 }
 
 body,

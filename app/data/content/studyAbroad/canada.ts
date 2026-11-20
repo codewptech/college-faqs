@@ -9,7 +9,8 @@ export const canadaGuide: CountryGuideContent = {
   lastUpdated: "2026-10-30T20:29:43+05:30",
   effectiveAt: null,
   seo: {
-    title: "Study in Canada: Complete Guide for Indian Students | College FAQs",
+    title:
+      "Study in Canada: Complete Guide for Indian Students | collegefaqs.com",
     description:
       "Explore studying in Canada: admissions, universities, student visas, budgets, accommodation and career considerations for Indian students.",
   },
@@ -17,7 +18,7 @@ export const canadaGuide: CountryGuideContent = {
   title: "Study in Canada: Complete Guide for Indian Students",
   subtitle: "GIC, PGWP, Accommodation & Budgeting",
   heroImage: {
-    src: "/editorial/canada-1.webp",
+    src: "https://assets.collegefaqs.com/study-abroad/country-guide/canada-1.png",
     alt: "Contemporary university building in Toronto with the CN Tower in the background",
     caption: "Modern campus architecture in Toronto",
     width: 783,
@@ -43,7 +44,7 @@ export const canadaGuide: CountryGuideContent = {
         },
         {
           type: "image",
-          src: "/editorial/canada-2.webp",
+          src: "https://assets.collegefaqs.com/study-abroad/country-guide/canada-2.png",
           alt: "Rows of desks and bookshelves in a historic university reading room",
           caption: "University library reading room",
           width: 292,
@@ -104,7 +105,7 @@ export const canadaGuide: CountryGuideContent = {
         },
         {
           type: "image",
-          src: "/editorial/canada-3.webp",
+          src: "https://assets.collegefaqs.com/study-abroad/country-guide/canada-3.png",
           alt: "Student bedroom with a desk and window",
           caption: "Example of student accommodation",
           width: 678,
@@ -130,7 +131,7 @@ export const canadaGuide: CountryGuideContent = {
         },
         {
           type: "image",
-          src: "/editorial/canada-4.webp",
+          src: "https://assets.collegefaqs.com/study-abroad/country-guide/canada-4.png",
           alt: "Students in graduation gowns walking together outdoors",
           caption: "Graduates celebrating completion of their studies",
           width: 387,

@@ -8,9 +8,9 @@ import SuccessDialog from "~~/app/components/ui/SuccessDialog.vue";
 import { useFormPreview } from "~~/app/composables/useFormPreview";
 
 useSeoMeta({
-  title: "MBA GDPI Preparation | College FAQs",
+  title: "MBA GDPI Preparation | collegefaqs.com",
   description:
-    "Prepare for MBA group discussions and personal interviews and organize your preferred colleges with College FAQs.",
+    "Prepare for MBA group discussions and personal interviews and organize your preferred colleges with collegefaqs.com.",
 });
 
 const modules = [

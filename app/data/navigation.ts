@@ -10,7 +10,7 @@ export interface NavigationGroup {
 
 export const primaryNavigation: NavigationItem[] = [
   { label: "Home", to: "/" },
-  { label: "About", to: "/about" },
+  { label: "About Us", to: "/about" },
 ];
 
 export const navigationGroups: NavigationGroup[] = [

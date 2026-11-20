@@ -1,4 +1,4 @@
-# College FAQs — Independent Audit Remediation Verification V1
+# collegefaqs.com — Independent Audit Remediation Verification V1
 
 Date: **1 November 2026, Asia/Kolkata**. Repository: `/mnt/data/dcode/college-faqs`. Branch: `main`; starting and ending HEAD: `d7a9f535d6ed8107fa7d1f97b91ad3b865d9c338`.
 
@@ -249,9 +249,9 @@ Before the preserve decision, Git history and offline schema comparison establis
 
 ### AUD-012 — Brand naming: no code change justified
 
-**Candidate cause:** Axe compares the whole visible linked brand/tagline against `aria-label="College FAQs home"` and reports a mismatch.
+**Candidate cause:** Axe compares the whole visible linked brand/tagline against `aria-label="collegefaqs.com home"` and reports a mismatch.
 
-**Action/files:** No header/footer source change. Manual inspection identifies “College FAQs” as the operative brand label, with smaller “Your College Repository” as supplementary description. Chrome confirms the actual accessible link name includes the complete operative label and the destination purpose. Keyboard activation/focus behavior remains usable.
+**Action/files:** No header/footer source change. Manual inspection identifies “collegefaqs.com” as the operative brand label, with smaller “Your College Repository” as supplementary description. Chrome confirms the actual accessible link name includes the complete operative label and the destination purpose. Keyboard activation/focus behavior remains usable.
 
 **Evidence/limits:** AX names and their superseded visible-text sources are saved in `final-browser-results.json`; keyboard checks passed. Axe still flags both links at both widths across all pages (104 repeated node instances). This was not hidden or reported as corrected. [W3C Label in Name guidance](https://www.w3.org/WAI/WCAG22/Understanding/label-in-name.html) distinguishes label identification from descriptions. No speech-control product/screen-reader conformance assessment was available, so no universal accessibility compliance claim follows. There is no demonstrated defect justifying blind concatenation of the tagline.
 

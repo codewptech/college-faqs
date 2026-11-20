@@ -1,4 +1,4 @@
-# College FAQs — Content & Media Implementation Report
+# collegefaqs.com — Content & Media Implementation Report
 
 **Source baseline:** `college-faqs-with-legal-content.zip` (the latest available ZIP, which already incorporated the user's original repository and the previous Option C/legal changes).
 **Implementation:** 30 October 2026.

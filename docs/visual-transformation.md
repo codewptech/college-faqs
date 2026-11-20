@@ -1,4 +1,4 @@
-# College FAQs: Red, White & Charcoal
+# collegefaqs.com: Red, White & Charcoal
 
 ## A. Overall outcome and baseline
 

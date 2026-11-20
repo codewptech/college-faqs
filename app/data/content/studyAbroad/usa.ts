@@ -10,7 +10,7 @@ export const usaGuide: CountryGuideContent = {
   effectiveAt: null,
   seo: {
     title:
-      "Study in the USA: Complete Guide for Indian Students | College FAQs",
+      "Study in the USA: Complete Guide for Indian Students | collegefaqs.com",
     description:
       "Explore studying in the United States: admissions, universities, student visas, budgets, accommodation and career considerations for Indian students.",
   },
@@ -18,7 +18,7 @@ export const usaGuide: CountryGuideContent = {
   title: "Study in the USA: Complete Guide for Indian Students",
   subtitle: "Costs, OPT, Scholarships & Living",
   heroImage: {
-    src: "/editorial/usa-1.webp",
+    src: "https://assets.collegefaqs.com/study-abroad/country-guide/usa-1.png",
     alt: "Red-brick university building with windows along a pedestrian path",
     caption: "University campus architecture",
     width: 387,
@@ -44,7 +44,7 @@ export const usaGuide: CountryGuideContent = {
         },
         {
           type: "image",
-          src: "/editorial/usa-2.webp",
+          src: "https://assets.collegefaqs.com/study-abroad/country-guide/usa-2.png",
           alt: "Two university students reading and writing in a library",
           caption: "Students studying in a university library",
           width: 739,
@@ -111,7 +111,7 @@ export const usaGuide: CountryGuideContent = {
         },
         {
           type: "image",
-          src: "/editorial/usa-3.webp",
+          src: "https://assets.collegefaqs.com/study-abroad/country-guide/usa-3.png",
           alt: "Furnished student studio apartment with a bed, desk and kitchenette",
           caption: "Example of student accommodation",
           width: 856,
@@ -137,7 +137,7 @@ export const usaGuide: CountryGuideContent = {
         },
         {
           type: "image",
-          src: "/editorial/usa-4.webp",
+          src: "https://assets.collegefaqs.com/study-abroad/country-guide/usa-4.png",
           alt: "Graduates celebrating outdoors in academic gowns and mortarboards",
           caption: "Graduation celebration",
           width: 678,

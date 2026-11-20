@@ -1,0 +1,44 @@
+▶ every enquiry form commits its contact and structured details before returning success
+  ✔ mba_mentor (300.029226ms)
+  ✔ mba_predictor (29.499779ms)
+  ✔ mba_application (21.899903ms)
+  ✔ mba_start (20.587854ms)
+  ✔ mba_gdpi (20.760133ms)
+  ✔ engineering_enquiry (17.107237ms)
+  ✔ study_abroad_profile (19.092465ms)
+  ✔ study_abroad_mentor (21.183485ms)
+✔ every enquiry form commits its contact and structured details before returning success (457.999576ms)
+✔ concurrent retries reuse a saved enquiry, conflicts preserve it, and new enquiries remain independent (69.21207ms)
+✔ invalid fields and conditional results produce useful errors without persisting or echoing personal data (131.548405ms)
+✔ HTTP rejects malformed JSON/encoding, unsupported methods, oversized bodies, invalid keys and foreign origins safely (193.161072ms)
+✔ a database write failure returns a safe error, leaves saved data intact and recovers (56.796599ms)
+✔ streamed requests are bounded by size and time without consuming saved-data integrity (10039.735928ms)
+✔ all eight forms have accessible controls and confirm real persisted submissions (12306.955998ms)
+ℹ [Vue warn]: Hydration node mismatch:
+ℹ Hydration completed but contains mismatches.
+✔ without JavaScript, native interactions cannot expose contact details in GET URLs (4497.254452ms)
+✔ validation focuses errors; a pending or failed submission keeps data and retries with the same key (1783.51643ms)
+ℹ [Vue warn]: Hydration node mismatch:
+ℹ Hydration completed but contains mismatches.
+✔ concurrent enquiries retain keyboard focus through every confirmation (1566.684823ms)
+ℹ [Vue warn]: Hydration node mismatch:
+ℹ Hydration completed but contains mismatches.
+✔ score/percentile and Other selections produce actionable validation (1524.619682ms)
+ℹ [Vue warn]: Hydration node mismatch:
+ℹ Hydration completed but contains mismatches.
+✔ mobile navigation works with the keyboard, Escape restores focus, and browser history works (2009.154012ms)
+✔ article anchors and FAQ disclosures are usable with the keyboard (2261.992902ms)
+✔ native Predictor selections survive validation, unrelated edits, row changes and persistence (2855.153046ms)
+✔ affected layouts fit the requested viewports and expose labeled form inputs immediately (18900.634239ms)
+✔ sticky header, article anchors, desktop dropdowns and tool focus states remain usable (4009.839633ms)
+✔ mobile program dropdowns close on navigation and keep focus visible after Escape and resize (2919.238958ms)
+✔ all public routes server-render usable content and navigation without JavaScript (981.574906ms)
+✔ an unknown nested route returns an actual 404 and safe HTML (51.81134ms)
+ℹ tests 27
+ℹ suites 0
+ℹ pass 27
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 67412.973158

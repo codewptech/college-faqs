@@ -3,7 +3,8 @@
   "type": "module",
   "private": true,
   "scripts": {
-    "build": "prisma generate && nuxt build",
+    "build": "prisma generate && nuxt build && node scripts/package-readiness.mjs",
+    "predev": "prisma generate",
     "dev": "nuxt dev",
     "generate": "nuxt generate",
     "preview": "nuxt preview",
@@ -12,13 +13,14 @@
     "check:all": "DATABASE_URL=postgresql://check@127.0.0.1:1/unused DIRECT_URL=postgresql://check@127.0.0.1:1/unused sh -c 'npm run db:validate && npm run typecheck:vue && npm run build'",
     "typecheck:vue": "nuxt prepare && node scripts/typecheck.mjs",
     "db:generate": "prisma generate",
+    "db:check:dev": "node --env-file-if-exists=.env scripts/check-submission-readiness.mjs --development",
     "db:validate": "prisma validate",
     "db:migrate:dev": "prisma migrate dev",
     "db:migrate:deploy": "prisma migrate deploy"
   },
   "dependencies": {
     "@prisma/client": "6.19.3",
-    "nuxt": "^4.5.2",
+    "nuxt": "^4.6.4",
     "vue": "^3.5.43",
     "vue-router": "^5.3.1",
     "zod": "4.6.7"
@@ -37,5 +39,15 @@
     "@prisma/client@6.19.3": true,
     "@prisma/engines@6.19.3": true,
     "prisma@6.19.3": true
+  },
+  "overrides": {
+    "@prisma/config": {
+      "c12": "3.3.4",
+      "deepmerge-ts": "8.0.2",
+      "effect": "3.22.1"
+    },
+    "archiver": {
+      "readdir-glob": "4.0.0"
+    }
   }
 }

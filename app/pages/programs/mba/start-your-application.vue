@@ -11,7 +11,7 @@ import {
 import MbaSubpageHero from "~~/app/components/mba/MbaSubpageHero.vue";
 
 useSeoMeta({
-  title: "Start Your MBA Application | College FAQs",
+  title: "Start Your MBA Application | collegefaqs.com",
   description:
     "Start the MBA application support process by sharing your shortlist, entrance exam context, and current admission stage.",
 });

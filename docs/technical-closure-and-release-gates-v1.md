@@ -1,4 +1,4 @@
-# College FAQs — Technical Closure and Release Gates V1
+# collegefaqs.com — Technical Closure and Release Gates V1
 
 Date: **1 November 2026 (Asia/Kolkata)**. Repository: `/mnt/data/dcode/college-faqs`.
 

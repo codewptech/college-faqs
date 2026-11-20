@@ -12,9 +12,9 @@ import {
 import MbaSubpageHero from "~~/app/components/mba/MbaSubpageHero.vue";
 
 useSeoMeta({
-  title: "MBA College Predictor | College FAQs",
+  title: "MBA College Predictor | collegefaqs.com",
   description:
-    "Enter one or more MBA entrance exam results and profile details in the College FAQs MBA College Predictor interface.",
+    "Enter one or more MBA entrance exam results and profile details in the collegefaqs.com MBA College Predictor interface.",
 });
 
 type ExamEntry = {
@@ -72,7 +72,9 @@ function removeExam(id: number) {
   );
 }
 
-function clearRowErrors(id: number) {
+function clearRowErrors(id: number, event: Event) {
+  if (event.type === "input" && event.target instanceof HTMLSelectElement)
+    return;
   clearErrors(
     `exam-name-${id}`,
     `exam-other-${id}`,
@@ -113,12 +115,13 @@ async function submitForm() {
 <template>
   <div class="mba-subpage">
     <MbaSubpageHero
+      compact
       eyebrow="MBA tool"
       title="College Predictor"
-      description="Add your MBA entrance exam information and basic preferences. Add up to five exams, with a score or percentile for each."
+      description="Add your MBA / PGDM entrance exam details (up to 5 exams), along with your basic preferences, to get a personalised college prediction report."
     />
 
-    <section class="section">
+    <section class="section mba-form-page__section">
       <div class="container mba-page-grid">
         <div class="mba-page-main">
           <form
@@ -133,7 +136,11 @@ async function submitForm() {
             @submit.prevent="submitForm"
           >
             <FormAvailability>
-              <FormDisclosure />
+              <FormDisclosure :show-legal="false">
+                Fields marked * are required. Submitting this form sends your
+                information to collegefaqs to generate your complete and
+                personalized College Prediction report.
+              </FormDisclosure>
               <div class="mba-form-section">
                 <div class="mba-form-section__heading">
                   <h2>Your details</h2>
@@ -265,8 +272,8 @@ async function submitForm() {
                     v-for="(entry, index) in exams"
                     :key="entry.id"
                     class="mba-record"
-                    @input="clearRowErrors(entry.id)"
-                    @change="clearRowErrors(entry.id)"
+                    @input="clearRowErrors(entry.id, $event)"
+                    @change="clearRowErrors(entry.id, $event)"
                   >
                     <legend class="form-label">Exam {{ index + 1 }}</legend>
 
@@ -570,6 +577,7 @@ async function submitForm() {
                 :error="submissionError"
                 :issues="submissionIssues"
               />
+              <FormDisclosure :show-intro="false" />
               <div class="form-actions">
                 <button
                   class="btn btn--primary btn--lg"

@@ -54,7 +54,7 @@ const props = defineProps<{
 }
 
 .program-card__media {
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 16 / 9;
   overflow: hidden;
   background: var(--color-white);
 }
@@ -69,8 +69,8 @@ const props = defineProps<{
   display: flex;
   flex: 1;
   flex-direction: column;
-  gap: var(--space-4);
-  padding: var(--space-6);
+  gap: var(--space-3);
+  padding: var(--space-5);
   border-top: 1px solid var(--color-border);
 }
 

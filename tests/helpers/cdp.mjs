@@ -13,15 +13,20 @@ export async function openBrowserTab(port) {
   const listeners = new Map();
   const errors = [];
   const warnings = [];
-  const scripts = new Set();
+  const scripts = new Map();
+  let documentLoader;
   let activity = Date.now();
   socket.addEventListener("message", ({ data }) => {
     const message = JSON.parse(data);
     if (
       message.method === "Network.requestWillBeSent" &&
-      message.params.type === "Script"
+      message.params.type === "Script" &&
+      (!documentLoader || message.params.loaderId === documentLoader)
     ) {
-      scripts.add(message.params.requestId);
+      scripts.set(message.params.requestId, {
+        url: message.params.request.url,
+        loaderId: message.params.loaderId,
+      });
       activity = Date.now();
     }
     if (
@@ -100,9 +105,15 @@ export async function openBrowserTab(port) {
     async navigate(url) {
       await send("Page.bringToFront");
       const previousOrigin = await evaluate("performance.timeOrigin");
+      documentLoader = undefined;
+      scripts.clear();
       const navigation = await send("Page.navigate", { url });
       if (navigation.errorText)
         throw new Error(`Navigation failed: ${navigation.errorText}`);
+      documentLoader = navigation.loaderId;
+      if (documentLoader)
+        for (const [requestId, script] of scripts)
+          if (script.loaderId !== documentLoader) scripts.delete(requestId);
       const newDocument = navigation.loaderId
         ? `performance.timeOrigin !== ${previousOrigin} && `
         : "";
@@ -116,7 +127,9 @@ export async function openBrowserTab(port) {
       )
         await new Promise((resolve) => setTimeout(resolve, 50));
       if (scripts.size)
-        throw new Error("Application scripts did not finish loading");
+        throw new Error(
+          `Application scripts did not finish loading: ${[...scripts.values()].map((script) => script.url).join(", ")}`,
+        );
       await evaluate(
         "Promise.race([document.fonts.ready, new Promise(r => setTimeout(r, 2000))])",
       );

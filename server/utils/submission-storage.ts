@@ -18,31 +18,16 @@ export type SubmissionDelegate = {
   }): Promise<StoredRecord | null>;
 };
 
-// Explicit dispatch: no request-provided database model or property access.
-function delegateFor(
-  prisma: PrismaClient,
-  value: ValidatedSubmission,
-): SubmissionDelegate {
-  switch (value.form) {
-    case "mba_mentor":
-      return prisma.mbaMentorEnquiry as unknown as SubmissionDelegate;
-    case "mba_predictor":
-      return prisma.mbaPredictorEnquiry as unknown as SubmissionDelegate;
-    case "mba_application":
-      return prisma.mbaApplicationEnquiry as unknown as SubmissionDelegate;
-    case "mba_start":
-      return prisma.mbaStartEnquiry as unknown as SubmissionDelegate;
-    case "mba_gdpi":
-      return prisma.mbaGdpiEnquiry as unknown as SubmissionDelegate;
-    case "engineering_enquiry":
-      return prisma.engineeringEnquiry as unknown as SubmissionDelegate;
-    case "study_abroad_profile":
-      return prisma.studyAbroadProfileEnquiry as unknown as SubmissionDelegate;
-    case "study_abroad_mentor":
-      return prisma.studyAbroadMentorEnquiry as unknown as SubmissionDelegate;
-  }
-  throw new Error("Unsupported form.");
-}
+const enquiryModels = {
+  mba_mentor: "mbaMentorEnquiry",
+  mba_predictor: "mbaPredictorEnquiry",
+  mba_application: "mbaApplicationEnquiry",
+  mba_start: "mbaStartEnquiry",
+  mba_gdpi: "mbaGdpiEnquiry",
+  engineering_enquiry: "engineeringEnquiry",
+  study_abroad_profile: "studyAbroadProfileEnquiry",
+  study_abroad_mentor: "studyAbroadMentorEnquiry",
+} as const satisfies Record<ValidatedSubmission["form"], keyof PrismaClient>;
 
 /** The unique DB key arbitrates concurrent retries, across processes/restarts. */
 export async function saveWithDelegate(
@@ -83,12 +68,15 @@ export async function saveWithDelegate(
   return { id: record.id, createdAt: record.createdAt.toISOString() };
 }
 
-export function persistSubmission(
+export async function persistSubmission(
   value: ValidatedSubmission,
   idempotencyKey: string,
 ) {
+  const prisma = await getPrisma();
+  // Only a validated form selects a model from the explicit allowlist.
+  const delegate = prisma[enquiryModels[value.form]];
   return saveWithDelegate(
-    delegateFor(getPrisma(), value),
+    delegate as unknown as SubmissionDelegate,
     value,
     idempotencyKey,
   );

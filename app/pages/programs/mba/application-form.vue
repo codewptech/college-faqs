@@ -11,9 +11,9 @@ import {
 import MbaSubpageHero from "~~/app/components/mba/MbaSubpageHero.vue";
 
 useSeoMeta({
-  title: "MBA Application Form | College FAQs",
+  title: "MBA Application Form | collegefaqs.com",
   description:
-    "Share the student and academic information needed to begin MBA application support with College FAQs.",
+    "Share the student and academic information needed to begin MBA application support with collegefaqs.com.",
 });
 
 const successDialogOpen = ref(false);

@@ -3,7 +3,7 @@ import MbaSubpageHero from "~~/app/components/mba/MbaSubpageHero.vue";
 import EmptyState from "~~/app/components/ui/EmptyState.vue";
 
 useSeoMeta({
-  title: "MBA College Updates | College FAQs",
+  title: "MBA College Updates | collegefaqs.com",
   description:
     "MBA admission notices and college updates will be published here when verified items are available.",
   robots: "noindex, follow",

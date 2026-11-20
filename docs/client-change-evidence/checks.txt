@@ -1,0 +1,758 @@
+npm notice run check:all
+npm notice run DATABASE_URL=postgresql://check@127.0.0.1:1/unused DIRECT_URL=postgresql://check@127.0.0.1:1/unused sh -c 'npm run db:validate && npm run typecheck:vue && npm run build'
+npm notice run db:validate
+npm notice run prisma validate
+Environment variables loaded from .env
+Prisma schema loaded from prisma/schema.prisma
+The schema at prisma/schema.prisma is valid 🚀
+npm notice run typecheck:vue
+npm notice run nuxt prepare && node scripts/typecheck.mjs
+[nuxt] modules:before: 0.204ms
+[nuxt] module:before: 0.098ms
+ℹ Module @nuxt/devtools took 128.95ms to setup.
+[nuxt] module:done: 0.051ms
+[nuxt] module:before: 0.033ms
+[nuxt] pages:routerOptions: 0.048ms
+ℹ Module nuxt:pages took 11.9ms to setup.
+[nuxt] module:done: 0.091ms
+[nuxt] module:before: 0.048ms
+ℹ Module nuxt:meta took 3.71ms to setup.
+[nuxt] module:done: 0.039ms
+[nuxt] module:before: 0.041ms
+ℹ Module nuxt:components took 6.55ms to setup.
+[nuxt] module:done: 0.068ms
+[nuxt] module:before: 0.03ms
+ℹ Module nuxt:compiler took 0.36ms to setup.
+[nuxt] module:done: 0.039ms
+[nuxt] module:before: 0.025ms
+ℹ Module nuxt:imports took 2.18ms to setup.
+[nuxt] module:done: 0.022ms
+[nuxt] module:before: 0.019ms
+ℹ Module nuxt:nuxt-config-schema took 0.5ms to setup.
+[nuxt] module:done: 0.035ms
+[nuxt] module:before: 0.027ms
+ℹ Module @nuxt/telemetry took 0.42ms to setup.
+[nuxt] module:done: 0.025ms
+[nuxt] imports:dirs: 0.033ms
+[nuxt] imports:sources: 0.154ms
+[nuxt] imports:context: 0.068ms
+[nuxt] imports:extend: 0.04ms
+[nuxt] builder:generateApp: 0.024ms
+[nuxt] schema:extend: 0.03ms
+[nuxt] schema:resolved: 0.027ms
+[nuxt] modules:done: 24.111ms
+[nuxt] nitro:config: 24.53ms
+[nuxt] telemetry:setup: 0.039ms
+[nuxt] nitro:init: 10.958ms
+[nuxt] ready: 0.034ms
+[nuxt] components:dirs: 0.035ms
+[nuxt] app:resolve: 1.409ms
+[nuxt] pages:extend: 0.195ms
+[nuxt] pages:resolved: 0.269ms
+[nuxt] components:extend: 0.348ms
+[nuxt] app:templates: 24.156ms
+[nuxt] server:routes: 0.549ms
+[nuxt] nitro:prepare:types: 0.585ms
+[nuxt] ℹ Compiled #build/app-component.mjs in 21.7ms
+[nuxt] ℹ Compiled #build/types/app.config.d.ts in 22.4ms
+[nuxt] ℹ Writing types/app.config.d.ts to #build/types/app.config.d.ts
+[nuxt] ℹ Compiled #build/app.config.mjs in 22.97ms
+[nuxt] ℹ Writing app.config.mjs to #build/app.config.mjs
+[nuxt] ℹ Compiled #build/types/build.d.ts in 23.27ms
+[nuxt] ℹ Writing types/build.d.ts to #build/types/build.d.ts
+[nuxt] ℹ Compiled #build/nitro.client.mjs in 23.05ms
+[nuxt] ℹ Compiled #build/css.mjs in 23.14ms
+[nuxt] ℹ Compiled #build/fetch.mjs in 23.25ms
+[nuxt] ℹ Compiled #build/fetch.d.ts in 23.4ms
+[nuxt] ℹ Writing fetch.d.ts to #build/fetch.d.ts
+[nuxt] ℹ Compiled #build/error-component.mjs in 23.76ms
+[nuxt] ℹ Compiled #build/global-polyfills.mjs in 23.94ms
+[nuxt] ℹ Compiled #build/island-renderer.mjs in 24.08ms
+[nuxt] ℹ Compiled #build/layouts.mjs in 24.05ms
+[nuxt] ℹ Compiled #build/middleware.mjs in 23.9ms
+[nuxt] ℹ Compiled #build/paths.mjs in 23.38ms
+[nuxt] ℹ Compiled #build/root-component.mjs in 23.45ms
+[nuxt] ℹ Compiled #build/types/modules.d.ts in 23.33ms
+[nuxt] ℹ Writing types/modules.d.ts to #build/types/modules.d.ts
+[nuxt] ℹ Compiled #build/types/shared-app.config.d.ts in 22.95ms
+[nuxt] ℹ Writing types/shared-app.config.d.ts to #build/types/shared-app.config.d.ts
+[nuxt] ℹ Compiled #build/test-component-wrapper.mjs in 23.27ms
+[nuxt] ℹ Compiled #build/types/vue-shim.d.ts in 23.36ms
+[nuxt] ℹ Writing types/vue-shim.d.ts to #build/types/vue-shim.d.ts
+[nuxt] ℹ Compiled #build/types/shared-server-routes.d.ts in 26.08ms
+[nuxt] ℹ Writing types/shared-server-routes.d.ts to #build/types/shared-server-routes.d.ts
+[nuxt] ℹ Compiled #build/types/nitro-layouts.d.ts in 26ms
+[nuxt] ℹ Writing types/nitro-layouts.d.ts to #build/types/nitro-layouts.d.ts
+[nuxt] ℹ Compiled #build/types/builder-env.d.ts in 26.48ms
+[nuxt] ℹ Writing types/builder-env.d.ts to #build/types/builder-env.d.ts
+[nuxt] ℹ Compiled #build/types/layouts.d.ts in 26.93ms
+[nuxt] ℹ Writing types/layouts.d.ts to #build/types/layouts.d.ts
+[nuxt] ℹ Compiled #build/routes.mjs in 27.11ms
+[nuxt] ℹ Compiled #build/pages.mjs in 19.86ms
+[nuxt] ℹ Compiled #build/types/middleware.d.ts in 19.82ms
+[nuxt] ℹ Writing types/middleware.d.ts to #build/types/middleware.d.ts
+[nuxt] ℹ Compiled #build/types/nitro-middleware.d.ts in 20.16ms
+[nuxt] ℹ Writing types/nitro-middleware.d.ts to #build/types/nitro-middleware.d.ts
+[nuxt] ℹ Compiled #build/unhead-options.mjs in 20.42ms
+[nuxt] ℹ Compiled #build/unhead.config.mjs in 20.48ms
+[nuxt] ℹ Compiled #build/components.d.ts in 20.55ms
+[nuxt] ℹ Writing components.d.ts to #build/components.d.ts
+[nuxt] ℹ Compiled #build/types/components.d.ts in 19.59ms
+[nuxt] ℹ Writing types/components.d.ts to #build/types/components.d.ts
+[nuxt] ℹ Compiled #build/components.plugin.mjs in 18.79ms
+[nuxt] ℹ Compiled #build/component-names.mjs in 18.79ms
+[nuxt] ℹ Compiled #build/components.islands.mjs in 18.81ms
+[nuxt] ℹ Compiled #build/component-chunk.mjs in 18.71ms
+[nuxt] ℹ Compiled #build/types/nitro-internal-api.d.ts in 18.52ms
+[nuxt] ℹ Writing types/nitro-internal-api.d.ts to #build/types/nitro-internal-api.d.ts
+[nuxt] ℹ Compiled #build/route-rules.mjs in 39.39ms
+[nuxt] ℹ Compiled #build/imports.mjs in 26.4ms
+[nuxt] ℹ Compiled #build/imports.d.ts in 26.53ms
+[nuxt] ℹ Writing imports.d.ts to #build/imports.d.ts
+[nuxt] ℹ Compiled #build/types/nitro-nuxt.d.ts in 26.63ms
+[nuxt] ℹ Writing types/nitro-nuxt.d.ts to #build/types/nitro-nuxt.d.ts
+[nuxt] ℹ Compiled #build/server-routes.d.ts in 39.57ms
+[nuxt] ℹ Writing server-routes.d.ts to #build/server-routes.d.ts
+[nuxt] ℹ Compiled #build/types/shared-imports.d.ts in 28.67ms
+[nuxt] ℹ Writing types/shared-imports.d.ts to #build/types/shared-imports.d.ts
+[nuxt] ℹ Compiled #build/types/runtime-config.d.ts in 41.85ms
+[nuxt] ℹ Writing types/runtime-config.d.ts to #build/types/runtime-config.d.ts
+[nuxt] ℹ Compiled #build/types/imports.d.ts in 33.75ms
+[nuxt] ℹ Writing types/imports.d.ts to #build/types/imports.d.ts
+[nuxt] pages:routerOptions: 0.028ms
+[nuxt] ℹ Compiled #build/router.options.mjs in 44.19ms
+[nuxt] ℹ Compiled #build/nuxt.config.mjs in 64.02ms
+[nuxt] ℹ Compiled #build/plugins.server.mjs in 1.52ms
+[nuxt] ℹ Compiled #build/plugins.client.mjs in 3.41ms
+[nuxt] ℹ Compiled #build/types/plugins.d.ts in 4.29ms
+[nuxt] ℹ Writing types/plugins.d.ts to #build/types/plugins.d.ts
+[nuxt] ℹ Generated app in 110ms (resolve 13ms, scan 24ms, compile 73ms), 49 template(s) changed
+[nuxt] imports:extend: 0.081ms
+[nuxt] builder:generateApp: 0.038ms
+[nuxt] app:templatesGenerated: 5.109ms
+[nuxt] build:before: 5.908ms
+[nuxt] schema:beforeWrite: 0.028ms
+[nuxt] schema:written: 0.039ms
+[nitro] types:extend: 0.193ms
+
+ Nuxt Build Performance
+
+  Phase                       Duration       RSS Delta      Heap Delta
+  ────────────────────────────────────────────────────────────────────
+  init                            11ms         +2.8 MB         -6.7 MB  █████░░
+  modules                         39ms         +1.1 MB         +3.8 MB  ███████░
+  modules:done                    24ms         +2.4 MB         +1.7 MB  ██████░░
+  nitro:config                    25ms            +0 B         +2.6 MB  ██████
+  nitro:createNitro              175ms         +6.0 MB        +19.2 MB  ██████████░░░░░
+  nitro:init                      11ms       +316.0 KB       +292.9 KB  █████
+  ready                            2ms       +128.0 KB       +136.6 KB  ██
+  app:generate                    87ms        +11.2 MB         -9.5 MB  █████████░░░░░░░░░░
+  app:templates                   24ms         +5.0 MB         +2.9 MB  ██████░░░░
+  app:templatesGenerated           5ms         +2.8 MB         +1.1 MB  ████░░
+  build:before                     6ms       +384.0 KB       +343.3 KB  ████
+  ────────────────────────────────────────────────────────────────────
+  Total                           1.2s       +104.9 MB        +41.6 MB
+  Tip: run with NODE_OPTIONS=--expose-gc to see retained heap per phase
+
+ Modules
+
+  • @nuxt/devtools — 129ms
+  • nuxt:pages — 12ms
+  • nuxt:components — 7ms
+
+ Details
+
+  • module:@nuxt/devtools — 128ms
+  • module:nuxt:pages — 11ms
+  • module:nuxt:components — 6ms
+
+ Data dump written to ./.nuxt/perf-report.json
+ Trace written to ./.nuxt/perf-trace.json (load in https://ui.perfetto.dev)
+
+[nitro] close: 0.186ms
+[nuxt] close: 6.643ms
+[nuxt] prepare:types: 34.702ms
+◆ Types generated in .nuxt.
+Using config from ./golar.config.mjs...
+golar:config .gitignore paths: (none)
+golar:config typecheck files:
+/mnt/data/dcode/college-faqs/app/app.vue
+/mnt/data/dcode/college-faqs/app/components/content/ContentCta.vue
+/mnt/data/dcode/college-faqs/app/components/content/ContentEditorialDates.vue
+/mnt/data/dcode/college-faqs/app/components/content/ContentOnThisPage.vue
+/mnt/data/dcode/college-faqs/app/components/content/ContentSections.vue
+/mnt/data/dcode/college-faqs/app/components/content/ContentText.vue
+/mnt/data/dcode/college-faqs/app/components/content/PendingResource.vue
+/mnt/data/dcode/college-faqs/app/components/explore/ExploreHero.vue
+/mnt/data/dcode/college-faqs/app/components/home/ProgramCard.vue
+/mnt/data/dcode/college-faqs/app/components/layout/AppBrand.vue
+/mnt/data/dcode/college-faqs/app/components/layout/AppFooter.vue
+/mnt/data/dcode/college-faqs/app/components/layout/AppHeader.vue
+/mnt/data/dcode/college-faqs/app/components/mba/MbaApplicationGuidance.vue
+/mnt/data/dcode/college-faqs/app/components/mba/MbaIcon.vue
+/mnt/data/dcode/college-faqs/app/components/mba/MbaNotice.vue
+/mnt/data/dcode/college-faqs/app/components/mba/MbaSubpageHero.vue
+/mnt/data/dcode/college-faqs/app/components/mba/MbaToolCard.vue
+/mnt/data/dcode/college-faqs/app/components/navigation/MobileNavigation.vue
+/mnt/data/dcode/college-faqs/app/components/navigation/NavDropdown.vue
+/mnt/data/dcode/college-faqs/app/components/navigation/WhatsAppLink.vue
+/mnt/data/dcode/college-faqs/app/components/study/StudyDestinationGuide.vue
+/mnt/data/dcode/college-faqs/app/components/ui/EmptyState.vue
+/mnt/data/dcode/college-faqs/app/components/ui/FormAvailability.vue
+/mnt/data/dcode/college-faqs/app/components/ui/FormDisclosure.vue
+/mnt/data/dcode/college-faqs/app/components/ui/LegalPage.vue
+/mnt/data/dcode/college-faqs/app/components/ui/SubmissionFeedback.vue
+/mnt/data/dcode/college-faqs/app/components/ui/SuccessDialog.vue
+/mnt/data/dcode/college-faqs/app/composables/useFormPreview.ts
+/mnt/data/dcode/college-faqs/app/composables/useFormSubmission.ts
+/mnt/data/dcode/college-faqs/app/data/brandAssets.ts
+/mnt/data/dcode/college-faqs/app/data/content/about.ts
+/mnt/data/dcode/college-faqs/app/data/content/explore/admissionGuide.ts
+/mnt/data/dcode/college-faqs/app/data/content/explore/educationLoan.ts
+/mnt/data/dcode/college-faqs/app/data/content/explore/faqs.ts
+/mnt/data/dcode/college-faqs/app/data/content/helpers.ts
+/mnt/data/dcode/college-faqs/app/data/content/legal/privacy.ts
+/mnt/data/dcode/college-faqs/app/data/content/legal/terms.ts
+/mnt/data/dcode/college-faqs/app/data/content/studyAbroad/australia.ts
+/mnt/data/dcode/college-faqs/app/data/content/studyAbroad/canada.ts
+/mnt/data/dcode/college-faqs/app/data/content/studyAbroad/france.ts
+/mnt/data/dcode/college-faqs/app/data/content/studyAbroad/georgia.ts
+/mnt/data/dcode/college-faqs/app/data/content/studyAbroad/germany.ts
+/mnt/data/dcode/college-faqs/app/data/content/studyAbroad/index.ts
+/mnt/data/dcode/college-faqs/app/data/content/studyAbroad/malaysia.ts
+/mnt/data/dcode/college-faqs/app/data/content/studyAbroad/uae.ts
+/mnt/data/dcode/college-faqs/app/data/content/studyAbroad/uk.ts
+/mnt/data/dcode/college-faqs/app/data/content/studyAbroad/usa.ts
+/mnt/data/dcode/college-faqs/app/data/content/types.ts
+/mnt/data/dcode/college-faqs/app/data/navigation.ts
+/mnt/data/dcode/college-faqs/app/data/resourceCatalog.ts
+/mnt/data/dcode/college-faqs/app/data/studyDestinations.ts
+/mnt/data/dcode/college-faqs/app/error.vue
+/mnt/data/dcode/college-faqs/app/layouts/default.vue
+/mnt/data/dcode/college-faqs/app/pages/about.vue
+/mnt/data/dcode/college-faqs/app/pages/explore/admission-guide.vue
+/mnt/data/dcode/college-faqs/app/pages/explore/education-loan.vue
+/mnt/data/dcode/college-faqs/app/pages/explore/faqs.vue
+/mnt/data/dcode/college-faqs/app/pages/index.vue
+/mnt/data/dcode/college-faqs/app/pages/privacy-policy.vue
+/mnt/data/dcode/college-faqs/app/pages/programs/engineering/index.vue
+/mnt/data/dcode/college-faqs/app/pages/programs/mba/application-form.vue
+/mnt/data/dcode/college-faqs/app/pages/programs/mba/college-predictor.vue
+/mnt/data/dcode/college-faqs/app/pages/programs/mba/college-updates.vue
+/mnt/data/dcode/college-faqs/app/pages/programs/mba/coupons.vue
+/mnt/data/dcode/college-faqs/app/pages/programs/mba/gdpi-preparation.vue
+/mnt/data/dcode/college-faqs/app/pages/programs/mba/index.vue
+/mnt/data/dcode/college-faqs/app/pages/programs/mba/start-your-application.vue
+/mnt/data/dcode/college-faqs/app/pages/programs/mba/talk-to-mentor.vue
+/mnt/data/dcode/college-faqs/app/pages/programs/study-abroad/australia.vue
+/mnt/data/dcode/college-faqs/app/pages/programs/study-abroad/canada.vue
+/mnt/data/dcode/college-faqs/app/pages/programs/study-abroad/france.vue
+/mnt/data/dcode/college-faqs/app/pages/programs/study-abroad/georgia.vue
+/mnt/data/dcode/college-faqs/app/pages/programs/study-abroad/germany.vue
+/mnt/data/dcode/college-faqs/app/pages/programs/study-abroad/index.vue
+/mnt/data/dcode/college-faqs/app/pages/programs/study-abroad/malaysia.vue
+/mnt/data/dcode/college-faqs/app/pages/programs/study-abroad/uae.vue
+/mnt/data/dcode/college-faqs/app/pages/programs/study-abroad/uk.vue
+/mnt/data/dcode/college-faqs/app/pages/programs/study-abroad/usa.vue
+/mnt/data/dcode/college-faqs/app/pages/terms-and-conditions.vue
+/mnt/data/dcode/college-faqs/app/utils/submission-payload.ts
+/mnt/data/dcode/college-faqs/nuxt.config.ts
+/mnt/data/dcode/college-faqs/server/api/health.get.ts
+/mnt/data/dcode/college-faqs/server/api/submissions.ts
+/mnt/data/dcode/college-faqs/server/utils/prisma.ts
+/mnt/data/dcode/college-faqs/server/utils/submission-http.ts
+/mnt/data/dcode/college-faqs/server/utils/submission-mapping.ts
+/mnt/data/dcode/college-faqs/server/utils/submission-security.ts
+/mnt/data/dcode/college-faqs/server/utils/submission-service.ts
+/mnt/data/dcode/college-faqs/server/utils/submission-storage.ts
+/mnt/data/dcode/college-faqs/shared/submission-contracts.ts
+golar:plugin:vue loaded language plugin +235ms (patching took +65ms)
+npm notice run build
+npm notice run prisma generate && nuxt build
+Environment variables loaded from .env
+Prisma schema loaded from prisma/schema.prisma
+
+✔ Generated Prisma Client (v6.19.3) to ./node_modules/@prisma/client in 123ms
+
+Start by importing your Prisma Client (See: https://pris.ly/d/importing-client)
+
+Tip: Need your database queries to be 1000x faster? Accelerate offers you that and more: https://pris.ly/tip-2-accelerate
+
+Building Nuxt for production...
+● Loading Nuxt config
+● Nuxt 4.6.3 (with Nitro 2.13.5, Vite 8.3.5 and Vue 3.5.44)
+● Setting up modules
+[nuxt] modules:before: 0.704ms
+[nuxt] module:before: 0.075ms
+ℹ Module @nuxt/devtools took 162.58ms to setup.
+[nuxt] module:done: 0.105ms
+[nuxt] module:before: 0.081ms
+[nuxt] pages:routerOptions: 0.116ms
+ℹ Module nuxt:pages took 34.41ms to setup.
+[nuxt] module:done: 0.111ms
+[nuxt] module:before: 0.077ms
+ℹ Module nuxt:meta took 7.22ms to setup.
+[nuxt] module:done: 0.099ms
+[nuxt] module:before: 0.1ms
+ℹ Module nuxt:components took 25.22ms to setup.
+[nuxt] module:done: 0.126ms
+[nuxt] module:before: 0.078ms
+ℹ Module nuxt:compiler took 2.26ms to setup.
+[nuxt] module:done: 0.064ms
+[nuxt] module:before: 0.05ms
+ℹ Module nuxt:imports took 6.36ms to setup.
+[nuxt] module:done: 0.053ms
+[nuxt] module:before: 0.048ms
+ℹ Module nuxt:nuxt-config-schema took 1.29ms to setup.
+[nuxt] module:done: 0.057ms
+[nuxt] module:before: 0.056ms
+ℹ Module @nuxt/telemetry took 0.91ms to setup.
+[nuxt] module:done: 0.065ms
+[nuxt] imports:dirs: 0.094ms
+[nuxt] imports:sources: 0.407ms
+[nuxt] imports:context: 0.193ms
+[nuxt] imports:extend: 0.104ms
+● Preparing app
+[nuxt] builder:generateApp: 0.372ms
+[nuxt] schema:extend: 0.076ms
+[nuxt] schema:resolved: 0.067ms
+[nuxt] modules:done: 79.745ms
+[nuxt] nitro:config: 45.398ms
+[nuxt] telemetry:setup: 0.056ms
+[nuxt] nitro:init: 12.873ms
+[nuxt] ready: 0.048ms
+● Nitro preset: node-server
+● Generating types
+[nitro] types:extend: 0.61ms
+[nuxt] prepare:types: 105.752ms
+[nuxt] components:dirs: 0.074ms
+[nuxt] app:resolve: 3.161ms
+[nuxt] pages:extend: 0.537ms
+[nuxt] pages:resolved: 0.722ms
+[nuxt] components:extend: 0.889ms
+[nuxt] app:templates: 62.877ms
+[nuxt] server:routes: 0.898ms
+[nuxt] nitro:prepare:types: 0.281ms
+[nuxt] ℹ Compiled #build/app-component.mjs in 37.62ms
+[nuxt] ℹ Compiled #build/types/app.config.d.ts in 38.64ms
+[nuxt] ℹ Writing types/app.config.d.ts to #build/types/app.config.d.ts
+[nuxt] ℹ Compiled #build/app.config.mjs in 39.39ms
+[nuxt] ℹ Writing app.config.mjs to #build/app.config.mjs
+[nuxt] ℹ Compiled #build/types/build.d.ts in 39.86ms
+[nuxt] ℹ Writing types/build.d.ts to #build/types/build.d.ts
+[nuxt] ℹ Compiled #build/nitro.client.mjs in 39.39ms
+[nuxt] ℹ Compiled #build/css.mjs in 39.51ms
+[nuxt] ℹ Compiled #build/fetch.mjs in 39.67ms
+[nuxt] ℹ Compiled #build/fetch.d.ts in 39.9ms
+[nuxt] ℹ Writing fetch.d.ts to #build/fetch.d.ts
+[nuxt] ℹ Compiled #build/error-component.mjs in 40.46ms
+[nuxt] ℹ Compiled #build/global-polyfills.mjs in 40.72ms
+[nuxt] ℹ Compiled #build/island-renderer.mjs in 40.95ms
+[nuxt] ℹ Compiled #build/layouts.mjs in 40.8ms
+[nuxt] ℹ Compiled #build/middleware.mjs in 40.39ms
+[nuxt] ℹ Compiled #build/paths.mjs in 39.4ms
+[nuxt] ℹ Compiled #build/root-component.mjs in 39.53ms
+[nuxt] ℹ Compiled #build/types/modules.d.ts in 39.28ms
+[nuxt] ℹ Writing types/modules.d.ts to #build/types/modules.d.ts
+[nuxt] ℹ Compiled #build/types/shared-app.config.d.ts in 38.49ms
+[nuxt] ℹ Writing types/shared-app.config.d.ts to #build/types/shared-app.config.d.ts
+[nuxt] ℹ Compiled #build/test-component-wrapper.mjs in 39.46ms
+[nuxt] ℹ Compiled #build/types/vue-shim.d.ts in 39.6ms
+[nuxt] ℹ Writing types/vue-shim.d.ts to #build/types/vue-shim.d.ts
+[nuxt] ℹ Compiled #build/types/shared-server-routes.d.ts in 42.95ms
+[nuxt] ℹ Writing types/shared-server-routes.d.ts to #build/types/shared-server-routes.d.ts
+[nuxt] ℹ Compiled #build/types/nitro-layouts.d.ts in 42.3ms
+[nuxt] ℹ Writing types/nitro-layouts.d.ts to #build/types/nitro-layouts.d.ts
+[nuxt] ℹ Compiled #build/types/builder-env.d.ts in 42.8ms
+[nuxt] ℹ Writing types/builder-env.d.ts to #build/types/builder-env.d.ts
+[nuxt] ℹ Compiled #build/types/layouts.d.ts in 43.41ms
+[nuxt] ℹ Writing types/layouts.d.ts to #build/types/layouts.d.ts
+[nuxt] ℹ Compiled #build/routes.mjs in 43.99ms
+[nuxt] ℹ Compiled #build/pages.mjs in 30.05ms
+[nuxt] ℹ Compiled #build/types/middleware.d.ts in 30.03ms
+[nuxt] ℹ Writing types/middleware.d.ts to #build/types/middleware.d.ts
+[nuxt] ℹ Compiled #build/types/nitro-middleware.d.ts in 30.63ms
+[nuxt] ℹ Writing types/nitro-middleware.d.ts to #build/types/nitro-middleware.d.ts
+[nuxt] ℹ Compiled #build/unhead-options.mjs in 31.14ms
+[nuxt] ℹ Compiled #build/unhead.config.mjs in 31.22ms
+[nuxt] ℹ Compiled #build/components.d.ts in 31.4ms
+[nuxt] ℹ Writing components.d.ts to #build/components.d.ts
+[nuxt] ℹ Compiled #build/types/components.d.ts in 30ms
+[nuxt] ℹ Writing types/components.d.ts to #build/types/components.d.ts
+[nuxt] ℹ Compiled #build/components.plugin.mjs in 29.42ms
+[nuxt] ℹ Compiled #build/component-names.mjs in 29.77ms
+[nuxt] ℹ Compiled #build/components.islands.mjs in 29.92ms
+[nuxt] ℹ Compiled #build/component-chunk.mjs in 29.86ms
+[nuxt] ℹ Compiled #build/types/nitro-internal-api.d.ts in 29.58ms
+[nuxt] ℹ Writing types/nitro-internal-api.d.ts to #build/types/nitro-internal-api.d.ts
+[nuxt] ℹ Compiled #build/route-rules.mjs in 68.94ms
+[nuxt] ℹ Compiled #build/imports.mjs in 45.33ms
+[nuxt] ℹ Compiled #build/imports.d.ts in 45.54ms
+[nuxt] ℹ Writing imports.d.ts to #build/imports.d.ts
+[nuxt] ℹ Compiled #build/types/nitro-nuxt.d.ts in 45.9ms
+[nuxt] ℹ Writing types/nitro-nuxt.d.ts to #build/types/nitro-nuxt.d.ts
+[nuxt] ℹ Compiled #build/server-routes.d.ts in 69.02ms
+[nuxt] ℹ Writing server-routes.d.ts to #build/server-routes.d.ts
+[nuxt] ℹ Compiled #build/types/shared-imports.d.ts in 48.85ms
+[nuxt] ℹ Writing types/shared-imports.d.ts to #build/types/shared-imports.d.ts
+[nuxt] ℹ Compiled #build/types/runtime-config.d.ts in 72.54ms
+[nuxt] ℹ Writing types/runtime-config.d.ts to #build/types/runtime-config.d.ts
+[nuxt] ℹ Compiled #build/types/imports.d.ts in 53.69ms
+[nuxt] ℹ Writing types/imports.d.ts to #build/types/imports.d.ts
+[nuxt] pages:routerOptions: 0.061ms
+[nuxt] ℹ Compiled #build/router.options.mjs in 72.27ms
+[nuxt] ℹ Compiled #build/nuxt.config.mjs in 108.22ms
+[nuxt] ℹ Compiled #build/plugins.server.mjs in 3.31ms
+[nuxt] ℹ Compiled #build/plugins.client.mjs in 6.88ms
+[nuxt] ℹ Compiled #build/types/plugins.d.ts in 8.88ms
+[nuxt] ℹ Writing types/plugins.d.ts to #build/types/plugins.d.ts
+[nuxt] ℹ Generated app in 238ms (resolve 50ms, scan 64ms, compile 125ms), 49 template(s) changed
+[nuxt] imports:extend: 0.091ms
+[nuxt] builder:generateApp: 0.08ms
+[nuxt] app:templatesGenerated: 9.105ms
+● Bundling client
+[nuxt] build:before: 8.977ms
+[nuxt] vite:extend: 7.73ms
+[nuxt] vite:extendConfig: 1.183ms
+[nuxt] vite:configResolved: 0.054ms
+ℹ Building client...
+ℹ vite v8.3.5 building client environment for production...
+transforming...
+✓ 416 modules transformed.
+rendering chunks...
+computing gzip size...
+ℹ node_modules/.cache/nuxt/.nuxt/dist/client/manifest.json                              13.70 kB │ gzip:  1.86 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/EmptyState.DI9fCjwQ.css               0.13 kB │ gzip:  0.11 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/default.CZ-mRHqT.css                  0.28 kB │ gzip:  0.17 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/useFormPreview.DF-NrMcL.css           0.30 kB │ gzip:  0.21 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/PendingResource.DfCKrKed.css          0.52 kB │ gzip:  0.26 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/education-loan.BzYpQgfo.css           2.89 kB │ gzip:  1.07 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/admission-guide.CDOWnVT2.css          2.93 kB │ gzip:  1.07 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/ExploreHero.v2rvG_Ef.css              3.51 kB │ gzip:  1.22 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/LegalPage.pZF9s1qx.css                3.55 kB │ gzip:  1.22 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/gdpi-preparation.C72nBzxQ.css         3.57 kB │ gzip:  1.19 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/ContentCta.Cqv6nf2S.css               3.71 kB │ gzip:  1.24 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/ContentEditorialDates.Bw71eaea.css    4.68 kB │ gzip:  1.45 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/faqs.DjA4MxXH.css                     4.73 kB │ gzip:  1.50 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/StudyDestinationGuide.BQTDQH0-.css    5.02 kB │ gzip:  1.49 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/about.DcUKl54q.css                    5.53 kB │ gzip:  1.63 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/engineering.8Fjj99e7.css              7.79 kB │ gzip:  1.83 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/pages.DfDaZihv.css                    8.07 kB │ gzip:  2.05 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/study-abroad.DPjIsx3g.css            11.85 kB │ gzip:  2.58 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/mba.X0AWazvU.css                     13.42 kB │ gzip:  2.16 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/entry.2hdNa2Pw.css                   29.73 kB │ gzip:  6.05 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/DbZDoMrM.js                           0.50 kB │ gzip:  0.35 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/CojdV7nZ.js                           0.81 kB │ gzip:  0.48 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/Cxo5_Ku3.js                           0.94 kB │ gzip:  0.51 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/BuApRRtb.js                           1.00 kB │ gzip:  0.52 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/BVKlO9ga.js                           1.15 kB │ gzip:  0.60 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/Bv8-QM85.js                           1.19 kB │ gzip:  0.62 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/vVw8RCgW.js                           1.39 kB │ gzip:  0.70 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/CqgaPN0s.js                           1.65 kB │ gzip:  0.58 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/C1OhSVPx.js                           2.35 kB │ gzip:  1.08 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/DeA7HXX6.js                           3.75 kB │ gzip:  1.63 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/gnJBYjWh.js                           4.47 kB │ gzip:  1.66 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/BMOTzKIR.js                           4.78 kB │ gzip:  1.87 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/CUp1hm8y.js                           5.55 kB │ gzip:  2.39 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/CTPGbpmU.js                           5.93 kB │ gzip:  2.11 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/BJp1xBsM.js                           5.96 kB │ gzip:  2.25 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/Bsr4YY9f.js                           7.66 kB │ gzip:  3.48 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/BEIWVg1_.js                           7.67 kB │ gzip:  3.63 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/7auvg2aa.js                           8.02 kB │ gzip:  3.67 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/Do1w7dIf.js                           8.06 kB │ gzip:  3.18 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/G4ZQVY3Q.js                           8.41 kB │ gzip:  2.76 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/DXCAaE6b.js                           9.09 kB │ gzip:  2.71 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/WWkyEDw_.js                           9.27 kB │ gzip:  4.03 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/x2GEzBmG.js                           9.34 kB │ gzip:  2.92 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/DdEacvCP.js                           9.36 kB │ gzip:  3.50 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/aZ85NBKZ.js                           9.38 kB │ gzip:  4.14 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/DHXFaA0p.js                           9.45 kB │ gzip:  4.13 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/1zIda38j.js                          10.14 kB │ gzip:  4.33 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/DXzW06uA.js                          10.95 kB │ gzip:  4.60 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/CRlZrOcB.js                          11.22 kB │ gzip:  3.81 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/CS6vtfJK.js                          11.42 kB │ gzip:  3.72 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/BsLUiA0d.js                          11.70 kB │ gzip:  3.78 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/BQdc1G1m.js                          12.89 kB │ gzip:  5.41 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/B84ual1H.js                          13.05 kB │ gzip:  4.25 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/BPIrgz9C.js                          13.85 kB │ gzip:  4.08 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/DMxwzD9C.js                          14.67 kB │ gzip:  4.32 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/CoA-NthC.js                          18.03 kB │ gzip:  5.57 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/Dfur1mNK.js                          26.15 kB │ gzip:  7.44 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/CYBMLyDj.js                          86.78 kB │ gzip: 31.46 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/DXcpols0.js                          98.87 kB │ gzip: 29.54 kB
+node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/Ce3gJ8Lc.js                         134.40 kB │ gzip: 51.68 kB
+
+ℹ ✓ built in 3.64s
+
+ WARN  [33m[PLUGIN_TIMINGS] [0mJavaScript callbacks ran for 3.4s of this 3.6s build (95%).
+3 callbacks are listed without a time. Their calls overlapped, so the time inside one call includes work from other calls. To find their cost, profile the build with node --cpu-prof:
+  - plugin nuxt:ssr-styles:client resolveId (265 calls)
+  - plugin vite:css transform (25 calls)
+  - plugin nuxt:resolve-bare-imports resolveId (4 calls)
+See https://rolldown.rs/reference/InputOptions.checks#bundlertimings for more details.
+
+
+[nuxt] vite:compiled: 0.095ms
+✔ Client built in 3677ms
+[nuxt] vite:extendConfig: 1.722ms
+● Bundling server
+[nuxt] vite:configResolved: 0.252ms
+ℹ Building server...
+ℹ vite v8.3.5 building ssr environment for production...
+transforming...
+✓ 233 modules transformed.
+rendering chunks...
+ℹ node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/faqs-styles.BQTt27Tn.mjs                         0.08 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/MbaApplicationGuidance-styles.DCJO0fyM.mjs       0.08 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/MbaToolCard-styles.BmG0YsF6.mjs                  0.08 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/about-styles.B1yZbHoV.mjs                        0.08 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/entry-styles.B0DCHMfq.mjs                        0.08 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/ProgramCard-styles.BudZUw3a.mjs                  0.08 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/default-styles.D1RkUbP9.mjs                      0.08 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/index-styles-2.Cc_bWksR.mjs                      0.08 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/index-styles-4.2yYwyBbB.mjs                      0.08 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/LegalPage-styles.IdJ6UQED.mjs                    0.08 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/ContentCta-styles.DFK1YXYv.mjs                   0.08 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/EmptyState-styles.ITJWq2G7.mjs                   0.08 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/ExploreHero-styles.CtQQkHFW.mjs                  0.09 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/FormDisclosure-styles.OeITbwDc.mjs               0.09 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/education-loan-styles.1EJvktIi.mjs               0.09 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/PendingResource-styles.sRgEN5Rq.mjs              0.09 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/admission-guide-styles.B21dxlNW.mjs              0.09 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/FormAvailability-styles.BNbrlWZ0.mjs             0.09 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/gdpi-preparation-styles.Csk8KyiA.mjs             0.09 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/ContentOnThisPage-styles.Xocc_24J.mjs            0.09 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/ContentEditorialDates-styles.wQswmDqQ.mjs        0.10 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/StudyDestinationGuide-styles.xrTGM-Cy.mjs        0.10 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/index-styles-3.BG-z4KKN.mjs                      0.15 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/index-styles.CWmHrQi-.mjs                        0.21 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/styles.mjs                                             3.07 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/FormAvailability-styles-1.mjs-CI9pWS3r.js        0.47 kB │ map:   1.02 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/EmptyState-styles-1.mjs-B5uZnOlS.js              0.48 kB │ map:   0.73 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/entry-styles-1.mjs-B7eGKwMN.js                   0.54 kB │ map:   0.43 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/FormDisclosure-styles-1.mjs-BEptbXqW.js          0.56 kB │ map:   1.09 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/default-styles-1.mjs-CR8j01PO.js                 0.64 kB │ map:   0.52 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/ContentEditorialDates-styles-1.mjs-Cubfz7mr.js   0.81 kB │ map:   2.75 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/PendingResource-styles-1.mjs-vhuHswbj.js         0.90 kB │ map:   1.71 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/render-list-XuXBViGf.js                          0.95 kB │ map:   1.43 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/index-3-styles-1.mjs-wTU5SJyk.js                 1.21 kB │ map:   1.13 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/EmptyState-BPo-NSBh.js                           1.70 kB │ map:   1.59 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/MbaSubpageHero-RIcyuPbv.js                       2.27 kB │ map:   2.26 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/resourceCatalog-nxOu-oY-.js                      2.32 kB │ map:   4.23 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/ExploreHero-Bfv0OSlF.js                          2.47 kB │ map:   5.67 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/PendingResource-RdBvuXa8.js                      2.55 kB │ map:   3.76 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/education-loan-styles-1.mjs-GxB2eg3f.js          3.26 kB │ map:  13.33 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/admission-guide-styles-1.mjs-CGOtJVdK.js         3.30 kB │ map:  13.83 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/coupons-RpcLjrwd.js                              3.43 kB │ map:   3.60 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/index-styles-1.mjs-BMtc-ec6.js                   3.49 kB │ map:   1.23 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/college-updates-C9pYUb7G.js                      3.56 kB │ map:   3.70 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/ContentCta-Bmf6JPHW.js                           3.79 kB │ map:   7.83 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/ExploreHero-styles-1.mjs-DnWkDzF5.js             3.87 kB │ map:   2.68 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/LegalPage-styles-1.mjs-DV3q-Zgh.js               3.90 kB │ map:   4.57 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/gdpi-preparation-styles-1.mjs-BQaxtTAT.js        3.95 kB │ map:  10.12 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/ContentCta-styles-1.mjs-CRO8N2ji.js              4.06 kB │ map:   3.38 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/index-styles-2.mjs-DdM0j4Pn.js                   4.34 kB │ map:   2.04 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/ContentOnThisPage-styles-1.mjs-CFX3rne4.js       4.64 kB │ map:   6.66 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/faqs-styles-1.mjs-UZJ3fbOY.js                    5.06 kB │ map:   9.06 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/StudyDestinationGuide-styles-1.mjs-CFT7vP9N.js   5.42 kB │ map:   9.17 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/LegalPage-Gk-Y9oPu.js                            5.58 kB │ map:  10.80 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/about-styles-1.mjs-7KCyejyA.js                   5.85 kB │ map:  21.20 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/ContentEditorialDates-DlsyKUtT.js                5.90 kB │ map:  20.21 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/index-styles-3.mjs-D3JwcLtX.js                   6.65 kB │ map:  11.45 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/index-3-styles-2.mjs-BnNdF5cu.js                 7.53 kB │ map:  15.12 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/index-2-styles-1.mjs-DzPlKt-v.js                 8.14 kB │ map:  23.00 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/privacy-policy-DcXoZE0p.js                       8.28 kB │ map:  11.55 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/StudyDestinationGuide-vLUd0aHC.js                8.68 kB │ map:  21.00 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/uk-pGvk_-NW.js                                   9.65 kB │ map:  12.00 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/canada-DJ3yrsDj.js                               9.76 kB │ map:  12.37 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/usa-At5Db-z1.js                                 10.13 kB │ map:  12.74 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/france-DDa93iA0.js                              11.72 kB │ map:  15.04 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/georgia-DsKFlGml.js                             11.74 kB │ map:  14.86 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/germany-HiFhzOCr.js                             11.98 kB │ map:  15.40 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/ContentSections-BuQ2t1qk.js                     12.02 kB │ map:  20.82 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/index-4-styles-1.mjs-w33fEr06.js                12.21 kB │ map:  43.80 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/gdpi-preparation-BQrSwf-M.js                    12.52 kB │ map:  24.09 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/malaysia-bYodz7qm.js                            12.73 kB │ map:  16.31 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/uae-6sg7XaJc.js                                 13.62 kB │ map:  17.78 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/pages-C_nc3Tm3.js                               13.73 kB │ map:  37.34 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/talk-to-mentor-tzCTjmFf.js                      13.81 kB │ map:  25.23 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/mba-CXHgpTOd.js                                 15.19 kB │ map:  37.78 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/faqs-CBEpPal7.js                                15.44 kB │ map:  31.09 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/australia-C-Eq5pQO.js                           15.93 kB │ map:  20.60 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/useFormPreview-CxDtl8bT.js                      16.27 kB │ map:  30.00 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/engineering-C7bdomTB.js                         19.59 kB │ map:  50.17 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/education-loan-BHdPn4uJ.js                      20.92 kB │ map:  40.76 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/terms-and-conditions-DSQxws6d.js                22.24 kB │ map:  29.75 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/default-Dy5gqzLO.js                             22.52 kB │ map:  44.17 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/application-form-BP8RGmtE.js                    22.92 kB │ map:  41.49 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/admission-guide-p8KhyzZ1.js                     23.58 kB │ map:  45.46 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/start-your-application-CakuIPg9.js              23.78 kB │ map:  41.98 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/about-B-5WWsQc.js                               24.67 kB │ map:  58.85 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/college-predictor-DEmfrwNE.js                   38.57 kB │ map:  66.53 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/study-abroad-h67Fwt1K.js                        53.33 kB │ map: 118.12 kB
+node_modules/.cache/nuxt/.nuxt/dist/server/server.mjs                                            72.46 kB │ map: 201.15 kB
+
+ℹ ✓ built in 2.69s
+[nuxt] build:manifest: 2.086ms
+[nuxt] vite:compiled: 0.074ms
+✔ Server built in 2713ms
+[nuxt] schema:beforeWrite: 0.039ms
+[nuxt] schema:written: 0.048ms
+● Building Nitro server
+[nuxt] nitro:build:before: 3.351ms
+[nuxt] prerender:routes: 0.05ms
+[nitro] prerender:routes: 0.47ms
+[nitro] build:before: 0.559ms
+[nitro] ✔ Generated public .output/public
+[nuxt] nitro:build:public-assets: 0.057ms
+[nitro] rollup:before: 148.65ms
+[nitro] types:extend: 0.072ms
+[nitro] ℹ Building Nuxt Nitro server (preset: node-server, compatibility date: 2025-07-15)
+● Bundling Nitro server (5.29s · 14.5s)
+[nitro] ✔ Nuxt Nitro server built
+  ├─ .output/server/chunks/_/error-template.mjs (4.48 kB) (1.75 kB gzip)
+  ├─ .output/server/chunks/_/submission-contracts.mjs (10.4 kB) (3.06 kB gzip)
+  ├─ .output/server/chunks/build/about-B-5WWsQc.mjs (25.3 kB) (5.43 kB gzip)
+  ├─ .output/server/chunks/build/about-styles.B1yZbHoV.mjs (6.06 kB) (1.88 kB gzip)
+  ├─ .output/server/chunks/build/admission-guide-p8KhyzZ1.mjs (24.2 kB) (5.56 kB gzip)
+  ├─ .output/server/chunks/build/admission-guide-styles.B21dxlNW.mjs (3.54 kB) (1.34 kB gzip)
+  ├─ .output/server/chunks/build/application-form-BP8RGmtE.mjs (23.6 kB) (4.31 kB gzip)
+  ├─ .output/server/chunks/build/australia-C-Eq5pQO.mjs (16.8 kB) (6.21 kB gzip)
+  ├─ .output/server/chunks/build/canada-DJ3yrsDj.mjs (10.6 kB) (4.26 kB gzip)
+  ├─ .output/server/chunks/build/college-predictor-DEmfrwNE.mjs (39.2 kB) (6.81 kB gzip)
+  ├─ .output/server/chunks/build/college-updates-C9pYUb7G.mjs (4.18 kB) (1.38 kB gzip)
+  ├─ .output/server/chunks/build/ContentCta-Bmf6JPHW.mjs (3.95 kB) (1.41 kB gzip)
+  ├─ .output/server/chunks/build/ContentCta-styles.DFK1YXYv.mjs (4.29 kB) (1.51 kB gzip)
+  ├─ .output/server/chunks/build/ContentEditorialDates-DlsyKUtT.mjs (6.08 kB) (1.75 kB gzip)
+  ├─ .output/server/chunks/build/ContentEditorialDates-styles.wQswmDqQ.mjs (1.08 kB) (456 B gzip)
+  ├─ .output/server/chunks/build/ContentOnThisPage-styles.Xocc_24J.mjs (4.89 kB) (1.62 kB gzip)
+  ├─ .output/server/chunks/build/ContentSections-BuQ2t1qk.mjs (12.2 kB) (3.36 kB gzip)
+  ├─ .output/server/chunks/build/coupons-RpcLjrwd.mjs (4.04 kB) (1.35 kB gzip)
+  ├─ .output/server/chunks/build/default-Dy5gqzLO.mjs (23.1 kB) (4.89 kB gzip)
+  ├─ .output/server/chunks/build/default-styles.D1RkUbP9.mjs (855 B) (425 B gzip)
+  ├─ .output/server/chunks/build/education-loan-BHdPn4uJ.mjs (21.5 kB) (4.91 kB gzip)
+  ├─ .output/server/chunks/build/education-loan-styles.1EJvktIi.mjs (3.5 kB) (1.33 kB gzip)
+  ├─ .output/server/chunks/build/EmptyState-BPo-NSBh.mjs (1.86 kB) (811 B gzip)
+  ├─ .output/server/chunks/build/EmptyState-styles.ITJWq2G7.mjs (703 B) (355 B gzip)
+  ├─ .output/server/chunks/build/engineering-C7bdomTB.mjs (20.2 kB) (4.74 kB gzip)
+  ├─ .output/server/chunks/build/entry-styles.B0DCHMfq.mjs (747 B) (383 B gzip)
+  ├─ .output/server/chunks/build/ExploreHero-Bfv0OSlF.mjs (2.63 kB) (977 B gzip)
+  ├─ .output/server/chunks/build/ExploreHero-styles.CtQQkHFW.mjs (4.1 kB) (1.48 kB gzip)
+  ├─ .output/server/chunks/build/faqs-CBEpPal7.mjs (16 kB) (4.71 kB gzip)
+  ├─ .output/server/chunks/build/faqs-styles.BQTt27Tn.mjs (5.26 kB) (1.76 kB gzip)
+  ├─ .output/server/chunks/build/FormAvailability-styles.BNbrlWZ0.mjs (718 B) (357 B gzip)
+  ├─ .output/server/chunks/build/FormDisclosure-styles.OeITbwDc.mjs (806 B) (396 B gzip)
+  ├─ .output/server/chunks/build/france-DDa93iA0.mjs (12.5 kB) (4.82 kB gzip)
+  ├─ .output/server/chunks/build/gdpi-preparation-BQrSwf-M.mjs (13.2 kB) (3.67 kB gzip)
+  ├─ .output/server/chunks/build/gdpi-preparation-styles.Csk8KyiA.mjs (4.19 kB) (1.46 kB gzip)
+  ├─ .output/server/chunks/build/georgia-DsKFlGml.mjs (12.6 kB) (4.91 kB gzip)
+  ├─ .output/server/chunks/build/germany-HiFhzOCr.mjs (12.8 kB) (4.91 kB gzip)
+  ├─ .output/server/chunks/build/index-3-styles-1.mjs-wTU5SJyk.mjs (1.37 kB) (605 B gzip)
+  ├─ .output/server/chunks/build/index-styles-1.mjs-BMtc-ec6.mjs (3.65 kB) (1.33 kB gzip)
+  ├─ .output/server/chunks/build/index-styles-2.Cc_bWksR.mjs (8.35 kB) (2.09 kB gzip)
+  ├─ .output/server/chunks/build/index-styles-2.mjs-DdM0j4Pn.mjs (4.5 kB) (1.48 kB gzip)
+  ├─ .output/server/chunks/build/index-styles-3.BG-z4KKN.mjs (7.97 kB) (2.16 kB gzip)
+  ├─ .output/server/chunks/build/index-styles-4.2yYwyBbB.mjs (12.4 kB) (2.83 kB gzip)
+  ├─ .output/server/chunks/build/index-styles.CWmHrQi-.mjs (7.32 kB) (2.04 kB gzip)
+  ├─ .output/server/chunks/build/LegalPage-Gk-Y9oPu.mjs (5.74 kB) (1.77 kB gzip)
+  ├─ .output/server/chunks/build/LegalPage-styles.IdJ6UQED.mjs (4.12 kB) (1.48 kB gzip)
+  ├─ .output/server/chunks/build/malaysia-bYodz7qm.mjs (13.6 kB) (5.12 kB gzip)
+  ├─ .output/server/chunks/build/mba-CXHgpTOd.mjs (15.8 kB) (4.22 kB gzip)
+  ├─ .output/server/chunks/build/MbaApplicationGuidance-styles.DCJO0fyM.mjs (605 B) (278 B gzip)
+  ├─ .output/server/chunks/build/MbaSubpageHero-RIcyuPbv.mjs (2.44 kB) (1.02 kB gzip)
+  ├─ .output/server/chunks/build/MbaToolCard-styles.BmG0YsF6.mjs (528 B) (271 B gzip)
+  ├─ .output/server/chunks/build/pages-C_nc3Tm3.mjs (14.3 kB) (3.69 kB gzip)
+  ├─ .output/server/chunks/build/PendingResource-RdBvuXa8.mjs (2.71 kB) (1.04 kB gzip)
+  ├─ .output/server/chunks/build/PendingResource-styles.sRgEN5Rq.mjs (1.14 kB) (513 B gzip)
+  ├─ .output/server/chunks/build/privacy-policy-DcXoZE0p.mjs (9.02 kB) (3.06 kB gzip)
+  ├─ .output/server/chunks/build/ProgramCard-styles.BudZUw3a.mjs (530 B) (274 B gzip)
+  ├─ .output/server/chunks/build/render-list-XuXBViGf.mjs (1.11 kB) (521 B gzip)
+  ├─ .output/server/chunks/build/resourceCatalog-nxOu-oY-.mjs (2.48 kB) (852 B gzip)
+  ├─ .output/server/chunks/build/start-your-application-CakuIPg9.mjs (24.5 kB) (4.56 kB gzip)
+  ├─ .output/server/chunks/build/study-abroad-h67Fwt1K.mjs (53.8 kB) (9.72 kB gzip)
+  ├─ .output/server/chunks/build/StudyDestinationGuide-styles.xrTGM-Cy.mjs (5.69 kB) (1.76 kB gzip)
+  ├─ .output/server/chunks/build/StudyDestinationGuide-vLUd0aHC.mjs (8.87 kB) (2.38 kB gzip)
+  ├─ .output/server/chunks/build/talk-to-mentor-tzCTjmFf.mjs (14.5 kB) (3.33 kB gzip)
+  ├─ .output/server/chunks/build/terms-and-conditions-DSQxws6d.mjs (23 kB) (6.41 kB gzip)
+  ├─ .output/server/chunks/build/uae-6sg7XaJc.mjs (14.4 kB) (5.4 kB gzip)
+  ├─ .output/server/chunks/build/uk-pGvk_-NW.mjs (10.5 kB) (4.41 kB gzip)
+  ├─ .output/server/chunks/build/usa-At5Db-z1.mjs (11 kB) (4.44 kB gzip)
+  ├─ .output/server/chunks/build/useFormPreview-CxDtl8bT.mjs (16.4 kB) (4.8 kB gzip)
+  ├─ .output/server/chunks/nitro/nitro.mjs (210 kB) (53 kB gzip)
+  ├─ .output/server/chunks/routes/api/health.get.mjs (696 B) (350 B gzip)
+  ├─ .output/server/chunks/routes/api/submissions.mjs (13 kB) (4.17 kB gzip)
+  ├─ .output/server/chunks/routes/renderer.mjs (24.4 kB) (8.2 kB gzip)
+  ├─ .output/server/chunks/virtual/entry.mjs (81.9 kB) (21.4 kB gzip)
+  ├─ .output/server/chunks/virtual/precomputed.mjs (40.6 kB) (3.77 kB gzip)
+  ├─ .output/server/chunks/virtual/styles.mjs (4.82 kB) (1.21 kB gzip)
+  ├─ .output/server/index.mjs (552 B) (276 B gzip)
+  ├─ .output/server/package.json (820 B) (358 B gzip)
+  └─ .output/server/timing.js (398 B) (230 B gzip)
+Σ Total size: 21.5 MB (8.96 MB gzip)
+[nitro] compiled: 0.031ms
+[nitro] ✔ You can preview this build using node .output/server/index.mjs
+[nuxt] build:done: 8.913s
+
+ Nuxt Build Performance
+
+  Phase                       Duration       RSS Delta      Heap Delta
+  ────────────────────────────────────────────────────────────────────
+  init                             9ms       +512.0 KB       +452.3 KB  ███
+  modules                         84ms         +2.4 MB         +2.7 MB  █████
+  modules:done                    82ms         +2.1 MB         +2.5 MB  █████
+  nitro:config                    45ms         +2.4 MB         -6.1 MB  ████
+  nitro:createNitro              201ms         +6.6 MB        +19.4 MB  ██████
+  nitro:init                      13ms       +256.0 KB       +285.8 KB  ███
+  ready                            2ms       +128.0 KB       +389.8 KB  █
+  prepare:types                  106ms         +7.0 MB         +4.5 MB  █████
+  app:generate                   177ms         +9.5 MB         -8.9 MB  ██████
+  app:templates                   63ms       +768.0 KB         +2.9 MB  █████
+  app:templatesGenerated           9ms         +2.4 MB         +1.0 MB  ███
+  build:before                     9ms            +0 B       +567.1 KB  ███
+  build:bundle                   683ms        +39.0 MB        +43.9 MB  ███████░░
+  build:done                       2ms       +128.0 KB        +75.2 KB  █
+  nitro:build                     8.9s       +255.5 MB       +152.9 MB  ██████████░░░░░░░░░░
+  ────────────────────────────────────────────────────────────────────
+  Total                          18.3s       +925.3 MB       +498.7 MB
+  Tip: run with NODE_OPTIONS=--expose-gc to see retained heap per phase
+
+ Modules
+
+  • @nuxt/devtools — 163ms
+  • nuxt:pages — 34ms
+  • nuxt:components — 25ms
+  • nuxt:meta — 7ms
+  • nuxt:imports — 6ms
+
+ Bundler Plugins
+
+  • vite:css transform — 793ms/file, max 3.1s (50 calls)
+  • nitro:node-externals resolveId — 98ms/file, max 1.3s (1171 calls)
+  • nuxt:resolve-bare-imports resolveId — 83ms/file (4 calls)
+  • nuxt:tree-shake-composables:transform transform — 8ms/file, max 85ms (25 calls)
+  • nitro:alias resolveId — 5ms/file, max 1.0s (1557 calls)
+  • vite:vue transform — 4ms/file, max 56ms (270 calls)
+  • nuxt:render-list transform — 3ms/file, max 12ms (23 calls)
+  • nitro:inject transform — 3ms/file, max 67ms (232 calls)
+  • nitro:nuxt:unhead:dedupe resolveId — 2ms/file, max 297ms (1639 calls)
+  • unctx:transform transform — 2ms/file, max 6ms (10 calls)
+  • nuxt:imports-transform transform — 1ms/file, max 66ms (649 calls)
+
+ Details
+
+  • module:@nuxt/devtools — 161ms
+  • module:nuxt:pages — 32ms
+  • module:nuxt:meta — 7ms
+  • module:nuxt:components — 25ms
+  • module:nuxt:imports — 6ms
+  • vite:extend — 8ms
+  • vite:client — 3.7s
+  • vite:server — 2.7s
+
+ Data dump written to ./node_modules/.cache/nuxt/.nuxt/perf-report.json
+ Trace written to ./node_modules/.cache/nuxt/.nuxt/perf-trace.json (load in https://ui.perfetto.dev)
+
+[nitro] close: 0.232ms
+[nuxt] close: 14.8ms
+config 256ms · modules 391ms · app 711ms · types 782ms · client 4.38s · server 2.71s · nitro 8.92s
+◆ ✨ Build complete in 18.1s!

@@ -1,4 +1,8 @@
 import {
+  databaseFailureReason,
+  submissionErrorCode,
+} from "./submission-database-errors.ts";
+import {
   validateSubmission,
   type SubmissionIssue,
   type ValidatedSubmission,
@@ -103,7 +107,7 @@ export function createSubmissionService(options: {
         return failure(
           403,
           "ORIGIN_NOT_ALLOWED",
-          "Submit this form from the College FAQs website.",
+          "Submit this form from the collegefaqs.com website.",
         );
       }
       const key = headers["idempotency-key"];
@@ -189,45 +193,16 @@ export function createSubmissionService(options: {
           "Unable to read this submission. Please try again.",
         );
       }
-      const failureObject =
-        error && typeof error === "object" ? error : undefined;
-      const code =
-        failureObject && "code" in failureObject
-          ? failureObject.code
-          : failureObject && "errorCode" in failureObject
-            ? failureObject.errorCode
-            : undefined;
-      if (code === "IDEMPOTENCY_CONFLICT") {
+      if (submissionErrorCode(error) === "IDEMPOTENCY_CONFLICT") {
         return failure(
           409,
           "IDEMPOTENCY_CONFLICT",
           "This request identifier was already used for different details. Please submit again.",
         );
       }
-      const initializationFailure =
-        failureObject &&
-        "name" in failureObject &&
-        failureObject.name === "PrismaClientInitializationError";
-      if (
-        initializationFailure ||
-        (typeof code === "string" &&
-          [
-            "DATABASE_UNAVAILABLE",
-            "P1000",
-            "P1001",
-            "P1002",
-            "P1003",
-            "P1008",
-            "P1010",
-            "P1011",
-            "P1012",
-            "P1013",
-            "P1017",
-            "P2024",
-            "P2037",
-          ].includes(code))
-      ) {
-        log("DATABASE_UNAVAILABLE");
+      const reason = databaseFailureReason(error);
+      if (reason) {
+        log(`DATABASE_UNAVAILABLE (${reason})`);
         return failure(
           503,
           "DATABASE_UNAVAILABLE",

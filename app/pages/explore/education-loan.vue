@@ -68,10 +68,10 @@ const navigationEntries = computed(() => [
 useSeoMeta({
   title:
     (content.ready && content.seo.title.trim()) ||
-    "Education Loan | College FAQs",
+    "Education Loan | collegefaqs.com",
   description:
     (content.ready && content.seo.description.trim()) ||
-    "Education Loan | College FAQs",
+    "Education Loan | collegefaqs.com",
   robots: () =>
     content.ready && hasContent.value ? "index, follow" : "noindex, follow",
 });
@@ -91,7 +91,7 @@ useSeoMeta({
         :eyebrow="content.eyebrow"
         :title="content.title.trim() || 'Education Loan'"
         :description="content.ready ? content.subtitle : undefined"
-        image="/placeholders/education-loan.svg"
+        image="https://assets.collegefaqs.com/explore/education-loan.png"
         image-alt=""
       >
         <template #actions>

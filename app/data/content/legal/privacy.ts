@@ -5,9 +5,9 @@ import type { LegalPageContent } from "../types";
 export const privacyContent: LegalPageContent = {
   ready: isResourcePublished("/privacy-policy"),
   seo: {
-    title: "Privacy Policy | College FAQs",
+    title: "Privacy Policy | collegefaqs.com",
     description:
-      "Learn how College FAQs collects, uses, shares and protects personal information submitted for educational counselling and admission assistance.",
+      "Learn how collegefaqs.com collects, uses, shares and protects personal information submitted for educational counselling and admission assistance.",
   },
   title: "Privacy Policy",
   publishedAt: "2026-11-01T00:00:00+05:30",

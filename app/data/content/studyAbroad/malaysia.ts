@@ -6,11 +6,11 @@ export const malaysiaGuide: CountryGuideContent = {
   slug: "malaysia",
   country: "Malaysia",
   publishedAt: null,
-  lastUpdated: "2026-10-30T20:29:43+05:30",
+  lastUpdated: "2026-11-19T21:46:01+05:30",
   effectiveAt: null,
   seo: {
     title:
-      "Study in Malaysia: Complete Guide for Indian Students | College FAQs",
+      "Study in Malaysia: Complete Guide for Indian Students | collegefaqs.com",
     description:
       "Explore studying in Malaysia: admissions, universities, student visas, budgets, accommodation and career considerations for Indian students.",
   },
@@ -19,7 +19,7 @@ export const malaysiaGuide: CountryGuideContent = {
   subtitle:
     "Student Pass (EMGS), Top Universities, Cost of Living, Accommodation & Career Path",
   heroImage: {
-    src: "/editorial/malaysia-1.webp",
+    src: "https://assets.collegefaqs.com/study-abroad/country-guide/malaysia-1.png",
     alt: "Petronas Twin Towers and Kuala Lumpur skyline at sunset",
     caption: "Kuala Lumpur city skyline",
     width: 547,
@@ -42,7 +42,7 @@ export const malaysiaGuide: CountryGuideContent = {
       blocks: [
         {
           type: "image",
-          src: "/editorial/malaysia-2.webp",
+          src: "https://assets.collegefaqs.com/study-abroad/country-guide/malaysia-2.png",
           alt: "Modern university campus building and pedestrian bridge",
           caption: "Example of university facilities in Malaysia",
           width: 690,
@@ -174,7 +174,7 @@ export const malaysiaGuide: CountryGuideContent = {
       blocks: [
         {
           type: "image",
-          src: "/editorial/malaysia-3.webp",
+          src: "https://assets.collegefaqs.com/study-abroad/country-guide/malaysia-3.png",
           alt: "Student bedroom with a desk and window",
           caption: "Example of student accommodation",
           width: 701,
@@ -218,8 +218,21 @@ export const malaysiaGuide: CountryGuideContent = {
           type: "list",
           items: [
             "Part-Time Work Regulations:",
-            "International students can work part-time for up to 20 hours per week only during semester breaks or holidays exceeding 7 days.",
-            "Work is restricted to specific sectors: restaurants, petrol kiosks, mini-markets, and hotels (individual job roles and employers are subject to immigration restrictions).",
+            "Do not start work without prior Immigration Department approval. Eligible public/private higher-education Student Pass holders must apply through their institution, with its support letter, semester/holiday schedule, job offer and passport/pass copy. EMGS directs students to attend with an institution representative.",
+            "Work is capped at 20 hours weekly at approved locations. EMGS restricts work to semester breaks or holidays longer than 7 days; Immigration’s Student Pass page describes work during study with approval. Confirm your permitted dates with the institution and Immigration before accepting a job.",
+            "Approved locations include restaurants, petrol stations, mini-markets, hotels and university/college areas. Language/training/accredited-centre students are excluded. Front-desk and student-recruitment work is prohibited; EMGS also excludes singers, masseurs, musicians and Guest Relation Officers. Approval is discretionary.",
+            [
+              {
+                text: "Immigration Student Pass work conditions",
+                href: "https://www.imi.gov.my/index.php/en/main-services/pass/student-pass/",
+              },
+              { text: " and " },
+              {
+                text: "EMGS student FAQ",
+                href: "https://educationmalaysia.gov.my/get-in-touch/faq",
+              },
+              { text: ". Reviewed 19 November 2026." },
+            ],
             "Internship Opportunities: Industrial training and internships integrated into degree programs are mandatory for most degrees, enabling students to gain industry experience with regional multinationals.",
             "Transitioning to Employment:",
             "Upon graduation, students securing job offers from companies in Malaysia can transition onto an Employment Pass (EP) or Professional Visit Pass.",

@@ -70,9 +70,7 @@ export const studyAbroadContent: StudyAbroadContent = {
   support: {
     eyebrow: "Planning support",
     title: "Make decisions with more clarity",
-    intro: [
-      "Explore practical areas described in the client’s destination guides.",
-    ],
+    intro: ["Explore practical advice in our destination guides."],
     items: [
       {
         title: "Course and university fit",
@@ -107,7 +105,7 @@ export const studyAbroadContent: StudyAbroadContent = {
     eyebrow: "Country resources",
     title: "Destination guides",
     intro: [
-      "Read detailed client-supplied guides covering admission requirements, budgets, housing and student life.",
+      "Read detailed destination guides covering admission requirements, budgets, housing and student life.",
     ],
   },
   sections: [

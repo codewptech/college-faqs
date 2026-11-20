@@ -4,11 +4,15 @@ defineProps<{
   title: string;
   description: string;
   backLabel?: string;
+  compact?: boolean;
 }>();
 </script>
 
 <template>
-  <section class="mba-subhero section">
+  <section
+    class="mba-subhero section"
+    :class="{ 'mba-subhero--compact': compact }"
+  >
     <div class="container mba-subhero__inner">
       <NuxtLink class="mba-subhero__back" to="/programs/mba">
         <span aria-hidden="true">←</span>

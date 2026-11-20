@@ -7,11 +7,11 @@ useSeoMeta({
   title: () =>
     content.ready && content.seo.title.trim()
       ? content.seo.title
-      : "Terms & Conditions | College FAQs",
+      : "Terms & Conditions | collegefaqs.com",
   description: () =>
     content.ready && content.seo.description.trim()
       ? content.seo.description
-      : "Terms & Conditions | College FAQs",
+      : "Terms & Conditions | collegefaqs.com",
   robots: () =>
     content.ready && hasLegalPageContent(content)
       ? "index, follow"

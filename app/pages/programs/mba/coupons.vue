@@ -3,7 +3,7 @@ import MbaSubpageHero from "~~/app/components/mba/MbaSubpageHero.vue";
 import EmptyState from "~~/app/components/ui/EmptyState.vue";
 
 useSeoMeta({
-  title: "Coupons & application offers | College FAQs",
+  title: "Coupons & application offers | collegefaqs.com",
   description:
     "MBA application offers will be published here when verified items are available.",
   robots: "noindex, follow",

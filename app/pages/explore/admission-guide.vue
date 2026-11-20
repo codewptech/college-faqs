@@ -65,10 +65,10 @@ const navigationEntries = computed(() => [
 useSeoMeta({
   title:
     (content.ready && content.seo.title.trim()) ||
-    "Admission Guide | College FAQs",
+    "Admission Guide | collegefaqs.com",
   description:
     (content.ready && content.seo.description.trim()) ||
-    "Admission Guide | College FAQs",
+    "Admission Guide | collegefaqs.com",
   robots: () =>
     content.ready && hasContent.value ? "index, follow" : "noindex, follow",
 });
@@ -88,7 +88,7 @@ useSeoMeta({
         :eyebrow="content.eyebrow"
         :title="content.title.trim() || 'Admission Guide'"
         :description="content.ready ? content.subtitle : undefined"
-        image="/placeholders/admission-guide.svg"
+        image="https://assets.collegefaqs.com/explore/admission-guide-1.png"
         image-alt=""
       >
         <template #actions>

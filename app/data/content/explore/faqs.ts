@@ -49,7 +49,7 @@ export const faqContent: FaqContent = {
     "Practical answers to your questions about colleges, admissions and education guidance.",
   introTitle: "Find the information you need",
   intro: [
-    "These answers explain College FAQs services and general admission considerations. Exact eligibility and policies vary by institution.",
+    "These answers explain collegefaqs.com services and general admission considerations. Exact eligibility and policies vary by institution.",
   ],
   items: [
     {

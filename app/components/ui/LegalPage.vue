@@ -41,7 +41,7 @@ const hasPublishedContent = computed(
     <div class="container">
       <div class="legal-page__content flow">
         <header class="flow">
-          <p class="legal-page__eyebrow">College FAQs</p>
+          <p class="legal-page__eyebrow">collegefaqs.com</p>
           <h1 id="legal-page-title">{{ content.title }}</h1>
           <ContentEditorialDates
             v-if="hasPublishedContent"
@@ -87,7 +87,7 @@ const hasPublishedContent = computed(
 
         <nav class="legal-page__links" aria-label="Related pages">
           <NuxtLink :to="relatedTo">{{ relatedTitle }}</NuxtLink>
-          <NuxtLink to="/about">About College FAQs</NuxtLink>
+          <NuxtLink to="/about">About collegefaqs.com</NuxtLink>
           <NuxtLink to="/">Return to Home</NuxtLink>
         </nav>
       </div>

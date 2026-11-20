@@ -5,14 +5,20 @@ const databaseGlobal = globalThis as typeof globalThis & {
   collegeFaqsPrisma?: PrismaClient;
 };
 
-export function getPrisma(): PrismaClient {
-  if (!process.env.DATABASE_URL) {
+export async function getPrisma(): Promise<PrismaClient> {
+  const datasourceUrl = process.env.DATABASE_URL?.trim();
+  if (!datasourceUrl) {
     throw Object.assign(new Error("Database is not configured."), {
-      code: "DATABASE_UNAVAILABLE",
+      code: "DATABASE_URL_MISSING",
     });
   }
-  return (databaseGlobal.collegeFaqsPrisma ??= new PrismaClient({
+  const prisma = (databaseGlobal.collegeFaqsPrisma ??= new PrismaClient({
+    datasourceUrl,
     log: [],
     errorFormat: "minimal",
   }));
+  // Connecting explicitly preserves Prisma's initialization code. Once
+  // connected, the process-wide client reuses its engine and connection pool.
+  await prisma.$connect();
+  return prisma;
 }
