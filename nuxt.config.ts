@@ -9,7 +9,7 @@ export default defineNuxtConfig({
     head: {
       htmlAttrs: { lang: "en" },
       link: [
-        { rel: 'icon', type: 'image/svg+xml', href: 'https://assets.collegefaqs.com/favicon.svg' },
+        { rel: 'icon', type: 'image/svg+xml', href: 'https://assets.collegefaqs.com/favicon.ico' },
       ],
     },
   },
